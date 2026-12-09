@@ -1,0 +1,64 @@
+{
+  "hash" : "e7105c43ada45c9f6e0006854ef1a1d95249231d",
+  "plugins" : {
+    "total" : {
+      "statistic" : {
+        "total" : 11,
+        "passed" : 9,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 1,
+        "broken" : 1
+      },
+      "time" : {
+        "start" : 1565083996621,
+        "stop" : 1565086828784,
+        "duration" : 2832163
+      }
+    },
+    "defects" : {
+      "totalCount" : 2,
+      "items" : [ {
+        "count" : 1,
+        "uid" : "19425fcdff78115f",
+        "message" : "AssertionError: The following asserts failed:\n\tNot able to select option",
+        "status" : "FAILED"
+      }, {
+        "count" : 1,
+        "uid" : "a58dd0b0f0c88f08",
+        "message" : "WebDriverException: disconnected: Unable to receive message from renderer\n  (Session info: chrome=76.0.3809.87)\nBuild info: version: '3.4.0', revision: 'unknown', time: 'unknown'\nSystem info: host: 'laptop-rajeshpatil.local', ip: '192.168.1.116', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.14.5', java.version: '1.8.0_131'\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCapabilities [{networkConnectionEnabled=false, chrome={chromedriverVersion=76.0.3809.68 (420c9498db8ce8fcd190a954d51297672c1515d5-refs/branch-heads/3809@{#864}), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.com.google.Chrome.njmlJV}, timeouts={implicit=0.0, pageLoad=300000.0, script=30000.0}, pageLoadStrategy=normal, unhandledPromptBehavior=dismiss and notify, strictFileInteractability=false, platform=ANY, proxy=Proxy(), goog:chromeOptions={debuggerAddress=localhost:62440}, acceptInsecureCerts=false, browserVersion=76.0.3809.87, browserName=chrome, javascriptEnabled=true, platformName=mac os x, setWindowRect=true}]\nSession ID: 3a4739f59a85bcb7b0c5e347e90f9ea1",
+        "status" : "BROKEN"
+      } ]
+    },
+    "xunit" : {
+      "totalCount" : 1,
+      "items" : [ {
+        "uid" : "ef23d07461eedf98",
+        "title" : "BI and CX Bulk Upload test cases Run : YBS Test [property_file=Properties_File6]",
+        "statistic" : {
+          "total" : 11,
+          "passed" : 9,
+          "pending" : 0,
+          "canceled" : 0,
+          "failed" : 1,
+          "broken" : 1
+        }
+      } ]
+    },
+    "behaviors" : {
+      "totalCount" : 1,
+      "items" : [ {
+        "title" : "BI Reports",
+        "statistic" : {
+          "total" : 11,
+          "passed" : 9,
+          "pending" : 0,
+          "canceled" : 0,
+          "failed" : 1,
+          "broken" : 1
+        }
+      } ]
+    },
+    "environment" : [ ]
+  }
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Automation test cases of CD Module" verbose="1">
+	 <test name="Bigco test" preserve-order="true">
+	 <parameter name="property_file" value="Properties_File1"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="Bigco" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			<class name="com.givingforce.automation.cd.TestUserSideCDApplication" />
+			<class name="com.givingforce.automation.cd.TestAdminSideCDApplication" />
+	</classes>
+	</test>
+	 <test name="Barclays test" preserve-order="true">
+	 <parameter name="property_file" value="Properties_File2"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="Barclays" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			<class name="com.givingforce.automation.cd.TestUserSideCDApplication" />
+			<class name="com.givingforce.automation.cd.TestAdminSideCDApplication" />
+	</classes>
+	</test>
+</suite> 

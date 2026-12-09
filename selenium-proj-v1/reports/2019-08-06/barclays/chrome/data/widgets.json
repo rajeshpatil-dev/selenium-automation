@@ -1,0 +1,64 @@
+{
+  "hash" : "e7105c43ada45c9f6e0006854ef1a1d95249231d",
+  "plugins" : {
+    "total" : {
+      "statistic" : {
+        "total" : 20,
+        "passed" : 18,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 1,
+        "broken" : 1
+      },
+      "time" : {
+        "start" : 1565066033858,
+        "stop" : 1565072872011,
+        "duration" : 6838153
+      }
+    },
+    "defects" : {
+      "totalCount" : 2,
+      "items" : [ {
+        "count" : 1,
+        "uid" : "52ac28a8771d52d8",
+        "message" : "AssertionError: The following asserts failed:\n\tNot able to select option",
+        "status" : "FAILED"
+      }, {
+        "count" : 1,
+        "uid" : "1fe27a4f295a1364",
+        "message" : "WebDriverException: disconnected: not connected to DevTools\n  (Session info: chrome=76.0.3809.87)\nBuild info: version: '3.4.0', revision: 'unknown', time: 'unknown'\nSystem info: host: 'laptop-rajeshpatil.local', ip: '192.168.1.116', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.14.5', java.version: '1.8.0_131'\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCapabilities [{networkConnectionEnabled=false, chrome={chromedriverVersion=76.0.3809.68 (420c9498db8ce8fcd190a954d51297672c1515d5-refs/branch-heads/3809@{#864}), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.com.google.Chrome.xDy6gz}, timeouts={implicit=0.0, pageLoad=300000.0, script=30000.0}, pageLoadStrategy=normal, unhandledPromptBehavior=dismiss and notify, strictFileInteractability=false, platform=ANY, proxy=Proxy(), goog:chromeOptions={debuggerAddress=localhost:55791}, acceptInsecureCerts=false, browserVersion=76.0.3809.87, browserName=chrome, javascriptEnabled=true, platformName=mac os x, setWindowRect=true}]\nSession ID: 23196ad20ac60a8fc4efb01e50520c04\n*** Element info: {Using=xpath, value=//*[@id='definitionModify']}",
+        "status" : "BROKEN"
+      } ]
+    },
+    "xunit" : {
+      "totalCount" : 1,
+      "items" : [ {
+        "uid" : "9b94321c082d858",
+        "title" : "BI and CX Bulk Upload test cases Run : Barclays Test [property_file=Properties_File2]",
+        "statistic" : {
+          "total" : 20,
+          "passed" : 18,
+          "pending" : 0,
+          "canceled" : 0,
+          "failed" : 1,
+          "broken" : 1
+        }
+      } ]
+    },
+    "behaviors" : {
+      "totalCount" : 1,
+      "items" : [ {
+        "title" : "BI Reports",
+        "statistic" : {
+          "total" : 20,
+          "passed" : 18,
+          "pending" : 0,
+          "canceled" : 0,
+          "failed" : 1,
+          "broken" : 1
+        }
+      } ]
+    },
+    "environment" : [ ]
+  }
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="BI and CX Bulk Upload test cases Run" verbose="1">
+<test name="Barclays Test " preserve-order="true">
+	 <parameter name="property_file" value="Properties_File2"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="Barclays" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			<class name="com.givingforce.automation.bi.TestAdminRunVolAppBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI" /> 	
+			<class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI" /> 	 
+ 			<class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI" /> 
+	</classes>
+	</test>
+	<test name="Britishgas Test " preserve-order="true">
+	 <parameter name="property_file" value="Properties_File3"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="BritishGas" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			<class name="com.givingforce.automation.bi.TestAdminRunVolAppBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI" /> 	
+			<class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI" /> 	 
+ 			<class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI" /> 
+	</classes>
+	</test>
+			<test name="HSBC Test " preserve-order="true">
+	 <parameter name="property_file" value="Properties_File4"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="HSBC" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			<class name="com.givingforce.automation.bi.TestAdminRunVolAppBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI" /> 	
+			<class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI" /> 	 
+ 			<class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI" /> 
+	</classes>
+	</test>
+		<test name="ELC Test" preserve-order="true">
+	 <parameter name="property_file" value="Properties_File5"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="ELC" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			<class name="com.givingforce.automation.bi.TestAdminRunVolAppBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI" /> 	
+			<class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI" /> 	 
+ 			<class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI" /> 
+	</classes>
+	</test>
+		<test name="YBS Test " preserve-order="true">
+	 <parameter name="property_file" value="Properties_File6"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="YBS" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			<class name="com.givingforce.automation.bi.TestAdminRunVolAppBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI" /> 	
+			<class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI" /> 	 
+ 			<class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI" /> 
+	</classes>
+	</test>
+</suite> 

@@ -1,0 +1,68 @@
+{
+  "uid" : "1a610f57a80b0645",
+  "name" : "test_volsavesanpshot",
+  "title" : "Run Volunteering Skill BI Report and Save, publish & View snapshot",
+  "time" : {
+    "start" : 1565153264065,
+    "stop" : 1565153392638,
+    "duration" : 128573
+  },
+  "summary" : {
+    "attachments" : 0,
+    "steps" : 0
+  },
+  "failure" : null,
+  "description" : {
+    "value" : "This is Save, publish & View snapshot for Volunteering Skill",
+    "type" : "TEXT"
+  },
+  "severity" : "NORMAL",
+  "status" : "PASSED",
+  "suite" : {
+    "uid" : "fbf09d2540995bd4",
+    "name" : "BI : ELC Test[property_file=Properties_File5]",
+    "title" : "BI : ELC Test[property_file=Properties_File5]"
+  },
+  "steps" : [ ],
+  "attachments" : [ ],
+  "issues" : [ ],
+  "testIds" : [ ],
+  "labels" : [ {
+    "name" : "testGroup",
+    "value" : "ELC Test"
+  }, {
+    "name" : "testClass",
+    "value" : "com.givingforce.automation.bi.TestAdminRunVolSkillsBI"
+  }, {
+    "name" : "language",
+    "value" : "JAVA"
+  }, {
+    "name" : "thread",
+    "value" : "27225@laptop-rajeshpatil.local.main(1)"
+  }, {
+    "name" : "suite-title",
+    "value" : "BI : ELC Test[property_file=Properties_File5]"
+  }, {
+    "name" : "testMethod",
+    "value" : "test_volsavesanpshot"
+  }, {
+    "name" : "suite-name",
+    "value" : "BI : ELC Test[property_file=Properties_File5]"
+  }, {
+    "name" : "feature",
+    "value" : "BI Reports"
+  }, {
+    "name" : "host",
+    "value" : "laptop-rajeshpatil.local"
+  }, {
+    "name" : "testSuite",
+    "value" : "BI"
+  }, {
+    "name" : "framework",
+    "value" : "TestNG"
+  }, {
+    "name" : "story",
+    "value" : "Volunteering Skill BI"
+  } ],
+  "parameters" : [ ]
+}

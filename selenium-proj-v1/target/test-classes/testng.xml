@@ -1,0 +1,50 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+ <suite name="Automation POC" verbose="1">
+	 <test name="property 1 test" > 
+
+		<parameter name="property_file" value="Properties_File1"></parameter>
+		<groups>
+			<run>
+				 <include name="login" /> 
+				<include name="bigco" />
+				 <include name="logout" /> 
+			</run>
+		</groups>
+	
+		<classes>
+			<class name="com.givingforce.automation.vol.TestReservedTeam"/> 
+			 
+	       	 <class name="com.givingforce.automation.vol.TestOpenTeam"/>
+		<!--
+			<class name="com.givingforce.automation.vol.TestOpenIndividual"/>
+			
+			<class name="com.givingforce.automation.vol.TestRecordedIndividual"/>  -->
+			
+		</classes>
+	</test>
+	
+	<test name="property 2 test">
+		<parameter name="property_file" value="Properties_File2"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="bigco" />
+				<include name="logout" />
+			</run>
+		</groups>
+		
+		<classes>
+			  
+		 <class name="com.givingforce.automation.vol.TestReservedTeam"/> 
+		
+			<class name="com.givingforce.automation.vol.TestOpenTeam"/>
+		<!-- 	
+			 <class name="com.givingforce.automation.vol.TestOpenIndividual"/>
+			
+			<class name="com.givingforce.automation.vol.TestRecordedIndividual"/> 
+		 -->
+		</classes>
+
+	</test>
+
+</suite>

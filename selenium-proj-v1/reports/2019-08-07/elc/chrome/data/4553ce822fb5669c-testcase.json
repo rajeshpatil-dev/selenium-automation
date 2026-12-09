@@ -1,0 +1,68 @@
+{
+  "uid" : "4553ce822fb5669c",
+  "name" : "test_volsavesanpshotandview",
+  "title" : "Run Volunteering Search BI Report and Save, publish & View snapshot",
+  "time" : {
+    "start" : 1565153049957,
+    "stop" : 1565153239652,
+    "duration" : 189695
+  },
+  "summary" : {
+    "attachments" : 0,
+    "steps" : 0
+  },
+  "failure" : null,
+  "description" : {
+    "value" : "This is Save, publish & View snapshot for Volunteering Search",
+    "type" : "TEXT"
+  },
+  "severity" : "NORMAL",
+  "status" : "PASSED",
+  "suite" : {
+    "uid" : "fbf09d2540995bd4",
+    "name" : "BI : ELC Test[property_file=Properties_File5]",
+    "title" : "BI : ELC Test[property_file=Properties_File5]"
+  },
+  "steps" : [ ],
+  "attachments" : [ ],
+  "issues" : [ ],
+  "testIds" : [ ],
+  "labels" : [ {
+    "name" : "testGroup",
+    "value" : "ELC Test"
+  }, {
+    "name" : "language",
+    "value" : "JAVA"
+  }, {
+    "name" : "thread",
+    "value" : "27225@laptop-rajeshpatil.local.main(1)"
+  }, {
+    "name" : "suite-title",
+    "value" : "BI : ELC Test[property_file=Properties_File5]"
+  }, {
+    "name" : "testMethod",
+    "value" : "test_volsavesanpshotandview"
+  }, {
+    "name" : "suite-name",
+    "value" : "BI : ELC Test[property_file=Properties_File5]"
+  }, {
+    "name" : "feature",
+    "value" : "BI Reports"
+  }, {
+    "name" : "host",
+    "value" : "laptop-rajeshpatil.local"
+  }, {
+    "name" : "testClass",
+    "value" : "com.givingforce.automation.bi.TestAdminRunVolSearchBI"
+  }, {
+    "name" : "testSuite",
+    "value" : "BI"
+  }, {
+    "name" : "framework",
+    "value" : "TestNG"
+  }, {
+    "name" : "story",
+    "value" : "Volunteering Search BI"
+  } ],
+  "parameters" : [ ]
+}

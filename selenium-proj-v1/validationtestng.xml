@@ -1,0 +1,27 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Automation validation test cases Run" verbose="1">
+	 <test name="Validation test" preserve-order="true">
+	 <parameter name="property_file" value="Properties_File1"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="Validation" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			<class name="com.givingforce.automation.vol.TestAdminCMT" />
+			<class name="com.givingforce.automation.vol.TestAdminEMT" />
+			<class name="com.givingforce.automation.vol.TestAdminInd" />
+			<class name="com.givingforce.automation.vol.TestAdminOnBehalfRecordInd" />
+			<class name="com.givingforce.automation.vol.TestAdminOnBehalfRecordTeam" />
+			<class name="com.givingforce.automation.vol.TestAdminOnBehalfSearchAndApply" /> 
+			<class name="com.givingforce.automation.vol.TestOpenIndividual"/>
+			<class name="com.givingforce.automation.vol.TestOpenTeam"/>
+			<class name="com.givingforce.automation.vol.TestRecordedIndividual"/>	
+			<class name="com.givingforce.automation.vol.TestRecordedTeam"/>
+			<class name="com.givingforce.automation.vol.TestReservedIndividual" />  
+			<class name="com.givingforce.automation.vol.TestReservedTeam" />
+	</classes>
+	</test>
+</suite> 

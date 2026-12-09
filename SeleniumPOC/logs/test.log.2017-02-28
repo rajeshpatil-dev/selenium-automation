@@ -1,0 +1,841 @@
+[DEBUG] 2017-02-28 00:28:18,828 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 00:28:44,621 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 00:28:54,699 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 00:28:54,784 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 00:28:57,715 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 00:28:57,770 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 00:28:58,838 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 00:29:15,229 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 00:34:45,741 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 00:34:52,497 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 00:35:02,560 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 00:35:02,642 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 00:35:06,019 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 00:35:06,091 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 00:35:07,150 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 00:35:34,102 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 00:48:03,210 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 00:48:27,295 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 00:48:37,398 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 00:48:37,482 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 00:48:40,416 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 00:48:40,464 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 00:48:41,530 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 00:48:57,261 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 00:50:38,953 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 00:50:51,521 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 00:51:01,571 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 00:51:01,662 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 00:51:05,761 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 00:51:05,815 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 00:51:06,889 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 00:51:22,557 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 00:53:56,947 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 00:54:08,027 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 00:54:18,102 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 00:54:18,187 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 00:54:21,345 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 00:54:21,395 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 00:54:22,488 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 00:54:38,020 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 10:35:48,718 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 10:35:50,735 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 10:36:00,803 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 10:36:00,898 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 10:36:03,457 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 10:36:03,508 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 10:36:04,541 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 10:36:20,179 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 10:39:40,523 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 10:39:42,584 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 10:39:52,617 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 10:39:52,713 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 10:39:55,275 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 10:39:55,334 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 10:39:56,386 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 10:40:11,682 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 11:13:39,637 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 11:13:43,565 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 11:13:53,655 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 11:13:53,740 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 11:13:56,652 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 11:13:56,699 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 11:13:57,782 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 11:14:01,676 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 11:16:28,225 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 11:16:30,161 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 11:16:40,251 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 11:16:40,342 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 11:16:43,101 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 11:16:43,160 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 11:16:44,219 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[ERROR] 2017-02-28 11:16:59,028 com.givingforce.automation.pages.VoIndividualOpprtunity tagselect(194) org.openqa.selenium.NoSuchElementException: Unable to locate element: .//*[@id='coding_1_chzn']/ul/li/input
+For documentation on this error, please visit: http://seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '10.0.0.10', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities [{rotatable=false, raisesAccessibilityExceptions=false, marionette=true, firefoxOptions={args=[], prefs={}}, appBuildId=20170125094131, version=, platform=MAC, proxy={}, command_id=1, specificationLevel=0, acceptSslCerts=false, processId=2672, browserVersion=51.0.1, platformVersion=16.4.0, XULappId={ec8030f7-c20a-464f-9b0e-13a3a9e97384}, browserName=firefox, takesScreenshot=true, takesElementScreenshot=true, platformName=darwin}]
+Session ID: 90b6a1d7-f248-7f46-9175-cf91226f0c2e
+*** Element info: {Using=xpath, value=.//*[@id='coding_1_chzn']/ul/li/input}
+[DEBUG] 2017-02-28 11:17:19,414 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 11:19:49,556 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 11:19:51,594 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 11:20:01,688 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 11:20:01,781 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 11:20:04,261 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 11:20:04,310 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 11:20:05,311 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 11:20:20,719 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 11:21:07,186 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 11:21:09,934 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 11:21:20,037 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 11:21:20,203 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 11:21:23,325 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 11:21:23,383 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 11:21:24,481 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 11:21:39,832 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 11:26:12,353 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 11:26:14,423 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 11:26:24,525 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 11:26:24,617 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 11:26:27,791 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 11:26:27,864 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 11:26:28,968 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 11:26:44,392 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 11:30:08,258 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 11:30:10,172 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 11:30:20,207 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 11:30:20,311 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 11:30:23,727 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 11:30:23,776 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 11:30:24,804 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 11:30:40,228 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 11:51:43,101 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 11:51:45,114 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 11:51:55,168 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 11:51:55,260 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 11:51:57,567 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 11:51:57,621 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 11:51:58,698 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 11:52:13,648 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 11:53:06,118 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 11:53:08,051 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 11:53:18,098 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 11:53:18,201 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 11:53:20,883 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 11:53:20,935 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 11:53:22,032 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 11:55:08,283 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 11:55:10,194 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 11:55:20,317 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 11:55:20,407 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 11:55:22,926 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 11:55:22,995 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 11:55:24,086 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 11:58:08,390 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 11:58:10,479 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 11:58:20,521 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 11:58:20,609 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 11:58:23,550 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 11:58:23,601 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 11:58:24,653 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 12:00:45,396 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 12:00:47,195 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 12:00:57,285 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 12:00:57,383 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 12:01:00,313 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 12:01:00,363 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 12:01:01,439 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 12:14:21,919 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 12:14:23,997 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 12:14:34,070 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 12:14:34,183 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 12:14:37,170 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 12:14:37,237 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 12:14:38,367 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 12:20:49,284 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 12:20:51,283 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 12:21:01,405 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 12:21:01,526 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 12:21:04,885 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 12:21:04,979 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 12:21:06,160 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 12:21:46,437 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 12:21:48,382 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 12:21:58,482 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 12:21:58,569 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 12:22:00,985 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 12:22:01,040 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 12:22:02,074 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 12:22:17,288 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 12:24:37,458 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 12:24:39,417 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 12:24:49,461 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 12:24:49,548 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 12:24:52,720 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 12:24:52,776 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 12:24:53,843 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 12:25:09,351 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 12:54:53,510 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 12:54:55,688 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 12:55:07,051 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 12:55:08,533 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 12:55:10,975 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 12:55:12,201 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 12:55:13,747 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[ERROR] 2017-02-28 12:55:19,194 com.givingforce.automation.pages.VoIndividualOpprtunity personinfo(87) org.openqa.selenium.WebDriverException: unknown error: keys should be a string
+  (Session info: chrome=56.0.2924.87)
+  (Driver info: chromedriver=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9),platform=Mac OS X 10.12.3 x86_64) (WARNING: The server did not provide any stacktrace information)
+Command duration or timeout: 50 milliseconds
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '10.0.0.12', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.tJFucy}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 07af2a70ddb270d1fe034bf8864b0bd6
+[INFO] 2017-02-28 12:55:21,871 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(274) Click Contiune Button
+[INFO] 2017-02-28 12:55:21,890 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(274) Click Contiune Button
+[DEBUG] 2017-02-28 12:55:31,919 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 13:34:10,650 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 13:34:13,885 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 13:34:23,955 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 13:34:25,329 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 13:34:27,565 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 13:34:28,587 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 13:34:29,911 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[ERROR] 2017-02-28 13:34:35,320 com.givingforce.automation.pages.VoIndividualOpprtunity personinfo(87) org.openqa.selenium.WebDriverException: unknown error: keys should be a string
+  (Session info: chrome=56.0.2924.87)
+  (Driver info: chromedriver=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9),platform=Mac OS X 10.12.3 x86_64) (WARNING: The server did not provide any stacktrace information)
+Command duration or timeout: 39 milliseconds
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '10.0.0.12', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.PuO5o8}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 7b7132551a84e2fabeff01f06de46c3e
+[INFO] 2017-02-28 13:34:37,844 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(274) Click Contiune Button
+[INFO] 2017-02-28 13:34:37,863 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(274) Click Contiune Button
+[DEBUG] 2017-02-28 13:34:47,894 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 13:36:40,707 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 13:36:42,823 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 13:36:52,894 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 13:36:52,981 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 13:36:55,810 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 13:36:55,862 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 13:36:57,000 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 13:37:12,095 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:02:44,494 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:02:47,130 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:02:57,234 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:02:57,324 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:02:59,809 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:02:59,864 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:03:00,946 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:03:16,508 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:04:01,358 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:04:03,407 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 14:04:04,288 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:04:04,290 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[ERROR] 2017-02-28 14:04:04,312 com.givingforce.automation.pages.HomePage <init>(19) java.lang.IllegalStateException: Not on Home Page
+[DEBUG] 2017-02-28 14:04:04,318 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:04:05,518 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:04:15,578 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:04:15,698 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:04:19,449 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:04:19,505 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:04:20,634 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:04:34,599 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:06:09,723 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:06:11,768 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 14:06:12,673 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:06:12,675 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[ERROR] 2017-02-28 14:06:12,705 com.givingforce.automation.pages.HomePage <init>(19) java.lang.IllegalStateException: Not on Home Page
+[DEBUG] 2017-02-28 14:06:12,712 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:06:14,070 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:06:24,159 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:06:24,252 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:06:27,138 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:06:27,212 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:06:28,366 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:06:42,426 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:14:10,079 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:14:12,355 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 14:14:13,168 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:14:13,170 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[ERROR] 2017-02-28 14:14:13,190 com.givingforce.automation.pages.HomePage <init>(19) java.lang.IllegalStateException: Not on Home Page
+[DEBUG] 2017-02-28 14:14:13,195 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:14:14,617 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:14:24,736 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:14:24,838 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:14:27,777 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:14:27,828 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:14:28,909 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:14:43,127 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:16:20,449 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:16:22,428 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:16:32,514 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:16:32,604 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:16:35,331 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:16:35,385 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:16:36,469 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:16:51,985 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:18:55,797 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:18:57,714 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:19:07,817 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:19:07,902 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:19:10,388 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:19:10,437 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:19:11,487 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:19:26,829 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:21:32,986 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:21:36,389 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:21:46,475 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:21:47,931 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:21:50,463 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:21:51,691 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:21:53,205 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[ERROR] 2017-02-28 14:21:58,546 com.givingforce.automation.pages.VoIndividualOpprtunity personinfo(87) org.openqa.selenium.WebDriverException: unknown error: keys should be a string
+  (Session info: chrome=56.0.2924.87)
+  (Driver info: chromedriver=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9),platform=Mac OS X 10.12.3 x86_64) (WARNING: The server did not provide any stacktrace information)
+Command duration or timeout: 43 milliseconds
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '10.0.0.12', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.oJsbMh}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 07e4fb5098659f98aa8ddf96c6d52433
+[INFO] 2017-02-28 14:22:01,165 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(274) Click Contiune Button
+[INFO] 2017-02-28 14:22:01,184 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(274) Click Contiune Button
+[DEBUG] 2017-02-28 14:22:11,228 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:22:54,320 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:22:57,760 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:23:07,797 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:23:09,328 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:23:11,774 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:23:12,906 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:23:14,414 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:23:32,754 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:25:09,860 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:25:13,441 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:25:23,485 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:25:24,909 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:25:27,353 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:25:28,580 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:25:30,024 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:25:33,767 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:26:22,613 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:26:26,053 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:26:36,138 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:26:37,618 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:26:39,957 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:26:41,202 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:26:42,690 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:27:00,976 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:29:57,578 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:30:00,967 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:30:11,007 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:30:12,459 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:30:14,704 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:30:15,925 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:30:17,395 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:30:45,779 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:32:51,831 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:32:55,246 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:33:05,306 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:33:06,713 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:33:08,985 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:33:10,211 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:33:11,707 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:33:35,276 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:36:16,656 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:36:18,655 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:36:30,007 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:36:31,343 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:36:33,583 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:36:34,812 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:36:36,203 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:37:04,415 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:42:07,155 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:42:10,568 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:42:20,594 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:42:22,177 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:42:24,395 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:42:25,491 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:42:27,014 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:42:53,051 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:44:21,778 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:44:23,807 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:44:35,199 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:44:36,628 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:44:38,972 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:44:40,199 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:44:41,707 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:45:11,903 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 14:56:12,909 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 14:56:16,231 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 14:56:27,496 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 14:56:28,516 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 14:56:30,008 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 14:56:30,789 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 14:56:31,715 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 14:57:00,375 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 15:08:15,786 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 15:08:19,596 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 15:08:21,557 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 15:08:21,559 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 15:08:22,601 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 15:08:24,088 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 15:08:24,876 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 15:08:25,889 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 15:08:54,580 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 15:22:35,215 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 15:22:37,128 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 15:22:48,427 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 15:22:49,543 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 15:22:51,295 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 15:22:52,163 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 15:22:53,579 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 15:23:22,578 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 15:24:38,683 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 15:24:40,861 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 15:24:52,189 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 15:24:53,622 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 15:24:56,064 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 15:24:57,220 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 15:24:58,728 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 15:25:28,605 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 15:35:13,111 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 15:36:41,736 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 15:36:42,757 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 15:36:42,759 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[ERROR] 2017-02-28 15:36:42,783 com.givingforce.automation.pages.HomePage <init>(19) java.lang.IllegalStateException: Not on Home Page
+[DEBUG] 2017-02-28 16:20:09,162 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 16:20:13,882 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 16:20:23,965 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 16:20:25,423 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 16:20:27,703 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 16:20:29,039 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 16:20:31,095 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 16:21:01,285 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 16:32:37,094 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 16:32:40,520 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 16:32:50,599 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 16:32:52,021 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 16:32:54,390 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 16:32:55,526 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 16:32:57,039 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 16:33:27,176 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 16:39:49,760 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 16:39:51,829 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 16:40:03,305 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 16:40:04,647 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 16:40:06,746 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 16:40:07,825 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 16:40:09,278 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 16:40:39,170 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 16:55:49,866 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 16:55:52,803 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 16:55:55,347 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 16:55:55,348 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 16:55:56,977 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 16:55:59,371 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 16:56:00,646 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 16:56:02,194 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 16:56:32,222 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 16:59:25,802 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 16:59:29,352 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 16:59:39,398 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 16:59:40,888 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 16:59:43,172 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 16:59:44,360 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 16:59:45,864 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 17:00:05,770 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 17:00:54,006 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 17:00:57,630 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 17:01:07,711 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 17:01:09,176 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 17:01:11,476 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 17:01:12,766 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 17:01:14,367 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 17:01:34,165 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 17:04:44,662 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 17:04:48,040 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 17:04:58,068 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 17:04:59,486 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 17:05:01,800 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 17:05:03,168 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 17:05:04,670 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 17:05:24,462 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(260) Reserve Individual Opportunity Created:VOL503661-24
+[DEBUG] 2017-02-28 17:05:24,466 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 17:13:42,494 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 17:13:48,333 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 17:13:58,413 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 17:13:59,862 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 17:14:01,690 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 17:14:02,614 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 17:14:04,300 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(20) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 17:14:23,927 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(261) Reserve Individual Opportunity Created:VOL503661-25
+[DEBUG] 2017-02-28 17:14:23,933 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 17:21:25,554 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 17:21:27,660 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 17:21:29,602 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 17:21:29,602 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 17:21:32,178 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 17:21:34,415 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 17:21:35,618 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 17:21:37,170 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 17:21:45,139 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(289) Click Contiune Button
+[DEBUG] 2017-02-28 17:21:55,379 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 18:09:51,491 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 18:09:53,825 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 18:10:05,179 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 18:10:06,749 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 18:10:09,068 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 18:10:10,309 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 18:10:11,852 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 18:10:33,068 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-26
+[DEBUG] 2017-02-28 18:10:33,074 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 18:13:20,194 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 18:13:23,716 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 18:13:25,969 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 18:13:25,971 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 18:13:27,270 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 18:13:29,350 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 18:13:30,445 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 18:13:31,933 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 18:13:39,887 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(290) Click Contiune Button
+[DEBUG] 2017-02-28 18:13:49,962 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 18:14:52,359 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 18:14:56,143 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 18:15:06,174 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 18:15:07,626 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 18:15:09,867 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 18:15:10,982 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 18:15:12,895 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 18:15:21,526 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(290) Click Contiune Button
+[DEBUG] 2017-02-28 18:15:31,585 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 18:16:52,006 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 18:16:54,228 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 18:17:05,529 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 18:17:06,966 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 18:17:09,266 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 18:17:10,463 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 18:17:12,010 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 18:17:20,053 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(290) Click Contiune Button
+[DEBUG] 2017-02-28 18:17:30,216 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 18:19:07,948 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 18:19:11,367 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 18:19:21,415 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 18:19:22,690 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 18:19:24,741 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 18:19:25,817 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 18:19:27,238 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 18:19:35,292 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(290) Click Contiune Button
+[DEBUG] 2017-02-28 18:19:45,500 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 18:24:51,818 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 18:24:55,987 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 18:24:58,488 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 18:24:58,489 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 18:24:59,928 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 18:25:02,322 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 18:25:03,719 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 18:25:05,426 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 18:25:13,574 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(290) Click Contiune Button
+[DEBUG] 2017-02-28 18:25:23,652 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 18:38:16,734 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 18:38:20,551 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 18:38:22,939 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 18:38:22,940 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 18:38:24,392 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 18:38:26,657 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 18:38:27,819 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 18:38:29,362 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 18:38:37,466 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(290) Click Contiune Button
+[DEBUG] 2017-02-28 18:38:47,512 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 18:43:28,250 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 18:43:31,650 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 18:43:41,689 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 18:43:43,089 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 18:43:45,239 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 18:43:46,505 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 18:43:48,020 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 18:44:07,776 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-27
+[DEBUG] 2017-02-28 18:44:07,780 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 18:47:16,321 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 18:47:20,748 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 18:47:30,776 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 18:47:32,130 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 18:47:34,475 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 18:47:35,628 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 18:47:37,177 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 18:47:56,957 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-28
+[DEBUG] 2017-02-28 18:47:56,963 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 18:49:52,512 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 18:49:56,075 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 18:50:06,159 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 18:50:07,601 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 18:50:09,881 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 18:50:11,104 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 18:50:12,632 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 18:50:20,368 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(290) Click Contiune Button
+[DEBUG] 2017-02-28 18:50:30,579 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 18:59:31,061 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 18:59:33,171 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 18:59:44,618 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 18:59:45,942 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 18:59:48,067 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 18:59:49,210 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 18:59:50,677 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 18:59:58,778 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(290) Click Contiune Button
+[DEBUG] 2017-02-28 19:00:09,006 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 19:02:54,174 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 19:03:04,182 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 19:03:06,575 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 19:03:06,578 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 19:03:07,992 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 19:03:10,300 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 19:03:10,380 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 19:03:13,048 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 19:03:21,284 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(290) Click Contiune Button
+[DEBUG] 2017-02-28 19:03:31,590 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 19:17:27,145 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 19:17:38,682 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 19:17:48,706 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 19:17:50,103 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 19:17:52,168 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 19:17:53,181 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 19:17:55,177 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 19:18:03,048 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(290) Click Contiune Button
+[DEBUG] 2017-02-28 19:18:13,089 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 19:51:20,761 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 19:51:24,846 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 19:51:34,927 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 19:51:36,362 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 19:51:38,599 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 19:51:39,766 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 19:51:41,266 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 19:52:01,476 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-29
+[DEBUG] 2017-02-28 19:52:01,482 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 20:01:52,961 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 20:01:56,659 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 20:01:58,995 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 20:01:58,996 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 20:02:00,382 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 20:02:02,763 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 20:02:03,924 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 20:02:05,423 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 20:02:25,292 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-30
+[DEBUG] 2017-02-28 20:04:28,010 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 20:04:48,007 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 20:04:50,370 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 20:04:50,371 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 20:04:51,769 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 20:04:54,703 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 20:04:55,845 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 20:04:57,335 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 20:05:17,197 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-31
+[DEBUG] 2017-02-28 20:05:17,202 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 20:07:05,130 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 20:07:08,584 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 20:07:10,898 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 20:07:10,900 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 20:07:12,237 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 20:07:14,497 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 20:07:15,635 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 20:07:17,125 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 20:07:36,841 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-32
+[DEBUG] 2017-02-28 20:07:36,846 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 20:11:25,878 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 20:11:28,665 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 20:11:30,860 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 20:11:30,861 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 20:11:32,269 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 20:11:34,375 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 20:11:35,456 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 20:11:36,874 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 20:11:56,364 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-33
+[DEBUG] 2017-02-28 20:11:56,369 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[DEBUG] 2017-02-28 20:12:53,198 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 20:12:55,909 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 20:12:58,040 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 20:12:58,041 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 20:12:59,324 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 20:13:01,353 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 20:13:02,408 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 20:13:03,836 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 20:13:23,099 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-34
+[DEBUG] 2017-02-28 21:56:41,942 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 21:56:45,450 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 21:56:55,541 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 21:56:57,019 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 21:56:59,355 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 21:57:00,481 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 21:57:01,978 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 21:57:21,714 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-35
+[DEBUG] 2017-02-28 22:37:38,674 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 22:37:42,311 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 22:37:52,419 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 22:37:53,810 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 22:37:55,943 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 22:37:57,066 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 22:37:58,814 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 22:38:18,270 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-36
+[DEBUG] 2017-02-28 22:42:02,232 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 22:42:06,845 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 22:42:16,897 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 22:42:18,412 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 22:42:20,754 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 22:42:21,876 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 22:42:23,379 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 22:42:43,185 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-37
+[DEBUG] 2017-02-28 22:43:59,193 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 22:44:02,843 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 22:44:12,913 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 22:44:14,329 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 22:44:16,772 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 22:44:17,998 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 22:44:19,648 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 22:44:39,338 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-38
+[DEBUG] 2017-02-28 22:51:13,355 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 22:51:15,853 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[INFO] 2017-02-28 22:51:19,777 com.givingforce.automation.pages.LoginPage addDetails(52) On Login Page
+[DEBUG] 2017-02-28 22:51:19,777 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 22:51:21,235 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 22:51:23,578 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 22:51:24,805 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 22:51:26,988 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 22:51:46,891 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-39
+[DEBUG] 2017-02-28 22:57:18,398 com.givingforce.automation.pages.LoginPage <init>(20) in login constructor
+[INFO] 2017-02-28 22:57:21,890 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[DEBUG] 2017-02-28 22:57:31,935 com.givingforce.automation.pages.HomePage <init>(16) in HomePage constructor
+[INFO] 2017-02-28 22:57:33,466 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 22:57:35,833 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 22:57:37,033 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 22:57:38,620 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 22:57:58,684 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-40
+[DEBUG] 2017-02-28 23:07:09,852 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-02-28 23:07:45,918 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-02-28 23:07:56,154 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '192.168.0.102', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.LBmjpr}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 5052f8698405c8119c6566442d70997b
+[DEBUG] 2017-02-28 23:07:56,156 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-02-28 23:07:57,504 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 23:07:59,655 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 23:08:00,758 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 23:08:02,428 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 23:08:22,025 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-41
+[DEBUG] 2017-02-28 23:10:57,627 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-02-28 23:11:01,221 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-02-28 23:11:11,448 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '192.168.0.102', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.DJi5fk}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 688b2a1eba468e71d9f68c5f229a922b
+[DEBUG] 2017-02-28 23:11:11,449 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-02-28 23:11:12,878 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 23:11:15,219 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 23:11:16,446 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 23:11:17,947 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 23:11:37,646 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-42
+[DEBUG] 2017-02-28 23:12:22,927 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-02-28 23:12:25,846 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[INFO] 2017-02-28 23:12:28,154 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[DEBUG] 2017-02-28 23:12:28,155 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-02-28 23:12:29,614 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 23:12:31,831 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 23:12:33,041 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 23:12:34,696 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 23:12:54,480 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(262) Reserve Individual Opportunity Created:VOL503661-43
+[DEBUG] 2017-02-28 23:27:24,801 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-02-28 23:27:28,210 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[INFO] 2017-02-28 23:27:30,626 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[DEBUG] 2017-02-28 23:27:30,627 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-02-28 23:27:32,004 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 23:27:34,368 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 23:27:35,579 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 23:27:37,396 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-02-28 23:27:57,390 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(263) Reserve Individual Opportunity Created:VOL503661-44
+[DEBUG] 2017-02-28 23:30:22,984 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-02-28 23:30:31,287 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[INFO] 2017-02-28 23:30:33,789 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[DEBUG] 2017-02-28 23:30:33,791 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-02-28 23:30:35,312 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 23:30:37,755 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 23:30:38,975 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 23:30:40,660 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[ERROR] 2017-02-28 23:30:57,408 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(306) java.lang.AssertionError: null: lists don't have the same size expected [0] but found [1]
+[DEBUG] 2017-02-28 23:31:00,374 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(263) Reserve Individual Opportunity Created:VOL503661-45
+[DEBUG] 2017-02-28 23:36:43,086 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-02-28 23:36:47,657 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-02-28 23:36:57,906 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '192.168.0.102', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.DCzf5n}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: a9f85d6d7ef064406bd94a1258b458e4
+[DEBUG] 2017-02-28 23:36:57,908 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-02-28 23:36:59,389 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 23:37:02,062 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 23:37:03,292 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 23:37:04,876 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 23:37:12,857 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-02-28 23:40:50,303 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-02-28 23:40:52,493 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[INFO] 2017-02-28 23:40:55,729 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[DEBUG] 2017-02-28 23:40:55,729 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-02-28 23:40:57,086 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 23:40:59,326 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 23:41:00,552 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 23:41:02,396 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 23:41:10,319 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[ERROR] 2017-02-28 23:41:10,322 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(306) java.lang.AssertionError: Lists differ at element [0]: Please enter a valid contact email != Please enter a valid contact emails expected [Please enter a valid contact email] but found [Please enter a valid contact emails]
+[DEBUG] 2017-02-28 23:43:37,156 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-02-28 23:43:40,900 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-02-28 23:43:51,147 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '192.168.0.102', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.WHYLfT}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 30afe5aea2a41228bd25ca59094a4af7
+[DEBUG] 2017-02-28 23:43:51,148 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-02-28 23:43:52,580 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 23:43:54,772 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 23:43:55,930 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 23:43:58,157 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 23:44:06,137 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[ERROR] 2017-02-28 23:44:06,140 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(306) java.lang.AssertionError: Lists differ at element [0]: Please enter a valid contact email != Please enter a valid contact emails expected [Please enter a valid contact email] but found [Please enter a valid contact emails]
+[DEBUG] 2017-02-28 23:45:19,877 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-02-28 23:45:23,593 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-02-28 23:45:33,689 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '192.168.0.102', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.RmNeD8}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 6b0e6318a4317a2589b501460c1bb1ed
+[DEBUG] 2017-02-28 23:45:33,690 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-02-28 23:45:35,103 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 23:45:37,446 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 23:45:38,675 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 23:45:40,227 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 23:45:48,135 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-02-28 23:52:30,015 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-02-28 23:52:35,939 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[INFO] 2017-02-28 23:52:38,223 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[DEBUG] 2017-02-28 23:52:38,224 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-02-28 23:52:39,653 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 23:52:41,912 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[DEBUG] 2017-02-28 23:53:29,516 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-02-28 23:53:31,786 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-02-28 23:53:41,857 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '192.168.0.102', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities [{rotatable=false, raisesAccessibilityExceptions=false, marionette=true, firefoxOptions={args=[], prefs={}}, appBuildId=20170125094131, version=, platform=MAC, proxy={}, command_id=1, specificationLevel=0, acceptSslCerts=false, processId=9721, browserVersion=51.0.1, platformVersion=16.4.0, XULappId={ec8030f7-c20a-464f-9b0e-13a3a9e97384}, browserName=firefox, takesScreenshot=true, takesElementScreenshot=true, platformName=darwin}]
+Session ID: 628f511b-c5ea-0c4d-84e3-90f20e3b0edd
+[DEBUG] 2017-02-28 23:53:41,858 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-02-28 23:53:41,952 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-02-28 23:53:45,144 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-02-28 23:53:45,201 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-02-28 23:53:46,311 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-02-28 23:53:52,499 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button

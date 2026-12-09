@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" />  
+    <script type="text/javascript" src="jquery-1.7.1.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>
+    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <br/>
+      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" class="collapse-all-link" title="Collapse/expand all the suites">
+          <img class="collapse-all-icon" src="collapseall.gif">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" class="navigator-link" panel-name="suite-BI">
+              <span class="suite-name border-failed">BI</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="test-xml-BI">
+                    <span>elcBI.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="testlist-BI">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="group-BI">
+                    <span>7 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="times-BI">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="reporter-BI">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="ignored-methods-BI">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="chronological-BI">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">10 methods, 3 failed,   7 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-BI" class="hide-methods failed suite-BI"> (hide)</a> <!-- hide-methods failed suite-BI -->
+                      <a href="#" panel-name="suite-BI" class="show-methods failed suite-BI"> (show)</a> <!-- show-methods failed suite-BI -->
+                    </span>
+                    <div class="method-list-content failed suite-BI">
+                      <span>
+                        <img width="3%" src="failed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-BI" title="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI" hash-for-method="test_volFeedBackBIDataValidation">test_volFeedBackBIDataValidation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="failed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-BI" title="com.givingforce.automation.bi.TestAdminRunVolAppBI" hash-for-method="test_volsavesanpshotandview">test_volsavesanpshotandview</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="failed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-BI" title="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI" hash-for-method="test_volsavesanpshotandview">test_volsavesanpshotandview</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-BI -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-BI" class="hide-methods passed suite-BI"> (hide)</a> <!-- hide-methods passed suite-BI -->
+                      <a href="#" panel-name="suite-BI" class="show-methods passed suite-BI"> (show)</a> <!-- show-methods passed suite-BI -->
+                    </span>
+                    <div class="method-list-content passed suite-BI">
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-BI" title="com.givingforce.automation.bi.TestAdminRunVolSkillsBI" hash-for-method="test_volsavesanpshot">test_volsavesanpshot</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-BI" title="com.givingforce.automation.bi.TestAdminRunPayrollLogBI" hash-for-method="test_volsavesanpshotandview">test_volsavesanpshotandview</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-BI" title="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI" hash-for-method="test_volsavesanpshotandview">test_volsavesanpshotandview</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-BI" title="com.givingforce.automation.bi.TestAdminRunCharityBI" hash-for-method="test_volsavesanpshotandview">test_volsavesanpshotandview</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-BI" title="com.givingforce.automation.bi.TestAdminRunVolOppBI" hash-for-method="test_volsavesanpshotandview">test_volsavesanpshotandview</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-BI" title="com.givingforce.automation.bi.TestAdminRunVolSearchBI" hash-for-method="test_volsavesanpshotandview">test_volsavesanpshotandview</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-BI" title="com.givingforce.automation.bi.TestAdminRunVolSkillsBI" hash-for-method="test_volsaveview">test_volsaveview</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-BI -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-BI" class="panel BI">
+          <div class="suite-BI-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_volsavesanpshotandview">
+                  </a> <!-- test_volsavesanpshotandview -->
+                  <span class="method-name">test_volsavesanpshotandview</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#bs-example-navbar-collapse-2 div:nth-of-type(1) ul.nav.navbar-nav.navigation li:nth-of-type(1) a&quot;}
+  (Session info: chrome=76.0.3809.87)
+For documentation on this error, please visit: http://seleniumhq.org/exceptions/no_such_element.html
+Build info: version: &apos;3.4.0&apos;, revision: &apos;unknown&apos;, time: &apos;unknown&apos;
+System info: host: &apos;laptop-rajeshpatil.local&apos;, ip: &apos;192.168.0.102&apos;, os.name: &apos;Mac OS X&apos;, os.arch: &apos;x86_64&apos;, os.version: &apos;10.14.5&apos;, java.version: &apos;1.8.0_131&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{networkConnectionEnabled=false, chrome={chromedriverVersion=76.0.3809.68 (420c9498db8ce8fcd190a954d51297672c1515d5-refs/branch-heads/3809@{#864}), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.com.google.Chrome.BljHZW}, timeouts={implicit=0.0, pageLoad=300000.0, script=30000.0}, pageLoadStrategy=normal, unhandledPromptBehavior=dismiss and notify, strictFileInteractability=false, platform=ANY, proxy=Proxy(), goog:chromeOptions={debuggerAddress=localhost:53535}, acceptInsecureCerts=false, browserVersion=76.0.3809.87, browserName=chrome, javascriptEnabled=true, platformName=mac os x, setWindowRect=true}]
+Session ID: f0075faff8486b97bc366dfa53faa0da
+*** Element info: {Using=css selector, value=#bs-example-navbar-collapse-2 div:nth-of-type(1) ul.nav.navbar-nav.navigation li:nth-of-type(1) a}
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:150)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:115)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:45)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:164)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:82)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:637)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:410)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByCssSelector(RemoteWebDriver.java:501)
+	at org.openqa.selenium.By$ByCssSelector.findElement(By.java:430)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:402)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at com.sun.proxy.$Proxy39.click(Unknown Source)
+	at com.givingforce.automation.pages.bi.BIHome.clickBusinessIntelligenceHomeLink(BIHome.java:229)
+	at com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI.test_volsavesanpshotandview(TestAdminRunVolFeedabackAllBI.java:118)
+	at org.apache.maven.plugin.surefire.InPluginVMSurefireStarter.runSuitesInProcess(InPluginVMSurefireStarter.java:87)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeProvider(AbstractSurefireMojo.java:1132)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeAfterPreconditionsChecked(AbstractSurefireMojo.java:991)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.execute(AbstractSurefireMojo.java:837)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo(DefaultBuildPluginManager.java:134)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:208)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:154)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:146)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:117)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:81)
+	at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:51)
+	at org.apache.maven.lifecycle.internal.LifecycleStarter.execute(LifecycleStarter.java:128)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:309)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:194)
+	at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:107)
+	at org.apache.maven.cli.MavenCli.execute(MavenCli.java:993)
+	at org.apache.maven.cli.MavenCli.doMain(MavenCli.java:345)
+	at org.apache.maven.cli.MavenCli.main(MavenCli.java:191)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:289)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:229)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:415)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:356)
+... Removed 39 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-BI-class-failed -->
+          <div class="suite-BI-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.givingforce.automation.bi.TestAdminRunVolFeedabackBI</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_volFeedBackBIDataValidation">
+                  </a> <!-- test_volFeedBackBIDataValidation -->
+                  <span class="method-name">test_volFeedBackBIDataValidation</span>
+                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
+	Not able to select option
+	at com.givingforce.automation.pages.bi.BIHome.verifySelectOption(BIHome.java:1401)
+	at com.givingforce.automation.bi.TestAdminRunVolFeedabackBI.test_volFeedBackBIDataValidation(TestAdminRunVolFeedabackBI.java:177)
+	at org.apache.maven.plugin.surefire.InPluginVMSurefireStarter.runSuitesInProcess(InPluginVMSurefireStarter.java:87)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeProvider(AbstractSurefireMojo.java:1132)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeAfterPreconditionsChecked(AbstractSurefireMojo.java:991)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.execute(AbstractSurefireMojo.java:837)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo(DefaultBuildPluginManager.java:134)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:208)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:154)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:146)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:117)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:81)
+	at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:51)
+	at org.apache.maven.lifecycle.internal.LifecycleStarter.execute(LifecycleStarter.java:128)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:309)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:194)
+	at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:107)
+	at org.apache.maven.cli.MavenCli.execute(MavenCli.java:993)
+	at org.apache.maven.cli.MavenCli.doMain(MavenCli.java:345)
+	at org.apache.maven.cli.MavenCli.main(MavenCli.java:191)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:289)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:229)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:415)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:356)
+... Removed 36 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-BI-class-failed -->
+          <div class="suite-BI-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.givingforce.automation.bi.TestAdminRunVolAppBI</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_volsavesanpshotandview">
+                  </a> <!-- test_volsavesanpshotandview -->
+                  <span class="method-name">test_volsavesanpshotandview</span>
+                  <div class="stack-trace">org.openqa.selenium.WebDriverException: disconnected: unable to send message to renderer
+  (Session info: chrome=76.0.3809.87)
+Build info: version: &apos;3.4.0&apos;, revision: &apos;unknown&apos;, time: &apos;unknown&apos;
+System info: host: &apos;laptop-rajeshpatil.local&apos;, ip: &apos;192.168.0.102&apos;, os.name: &apos;Mac OS X&apos;, os.arch: &apos;x86_64&apos;, os.version: &apos;10.14.5&apos;, java.version: &apos;1.8.0_131&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{networkConnectionEnabled=false, chrome={chromedriverVersion=76.0.3809.68 (420c9498db8ce8fcd190a954d51297672c1515d5-refs/branch-heads/3809@{#864}), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.com.google.Chrome.h3tanM}, timeouts={implicit=0.0, pageLoad=300000.0, script=30000.0}, pageLoadStrategy=normal, unhandledPromptBehavior=dismiss and notify, strictFileInteractability=false, platform=ANY, proxy=Proxy(), goog:chromeOptions={debuggerAddress=localhost:53481}, acceptInsecureCerts=false, browserVersion=76.0.3809.87, browserName=chrome, javascriptEnabled=true, platformName=mac os x, setWindowRect=true}]
+Session ID: a0523fca0971025efbd9e6d79f237986
+*** Element info: {Using=css selector, value=.alert-danger}
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:150)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:115)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:45)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:164)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:82)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:637)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:410)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByCssSelector(RemoteWebDriver.java:501)
+	at org.openqa.selenium.By$ByCssSelector.findElement(By.java:430)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:402)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at com.sun.proxy.$Proxy39.isDisplayed(Unknown Source)
+	at com.givingforce.automation.pages.BasePage.hasError(BasePage.java:728)
+	at com.givingforce.automation.pages.common.Login.otherSessionFound(Login.java:66)
+	at com.givingforce.automation.pages.common.Login.doLogIn(Login.java:58)
+	at com.givingforce.automation.bi.TestAdminRunVolAppBI.test_volsavesanpshotandview(TestAdminRunVolAppBI.java:113)
+	at org.apache.maven.plugin.surefire.InPluginVMSurefireStarter.runSuitesInProcess(InPluginVMSurefireStarter.java:87)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeProvider(AbstractSurefireMojo.java:1132)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeAfterPreconditionsChecked(AbstractSurefireMojo.java:991)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.execute(AbstractSurefireMojo.java:837)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo(DefaultBuildPluginManager.java:134)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:208)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:154)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:146)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:117)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:81)
+	at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:51)
+	at org.apache.maven.lifecycle.internal.LifecycleStarter.execute(LifecycleStarter.java:128)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:309)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:194)
+	at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:107)
+	at org.apache.maven.cli.MavenCli.execute(MavenCli.java:993)
+	at org.apache.maven.cli.MavenCli.doMain(MavenCli.java:345)
+	at org.apache.maven.cli.MavenCli.main(MavenCli.java:191)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:289)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:229)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:415)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:356)
+... Removed 39 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-BI-class-failed -->
+          <div class="suite-BI-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.givingforce.automation.bi.TestAdminRunVolSkillsBI</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_volsavesanpshot">
+                  </a> <!-- test_volsavesanpshot -->
+                  <span class="method-name">test_volsavesanpshot</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_volsaveview">
+                  </a> <!-- test_volsaveview -->
+                  <span class="method-name">test_volsaveview</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-BI-class-passed -->
+          <div class="suite-BI-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.givingforce.automation.bi.TestAdminRunCharityBI</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_volsavesanpshotandview">
+                  </a> <!-- test_volsavesanpshotandview -->
+                  <span class="method-name">test_volsavesanpshotandview</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-BI-class-passed -->
+          <div class="suite-BI-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.givingforce.automation.bi.TestAdminRunVolOppBI</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_volsavesanpshotandview">
+                  </a> <!-- test_volsavesanpshotandview -->
+                  <span class="method-name">test_volsavesanpshotandview</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-BI-class-passed -->
+          <div class="suite-BI-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.givingforce.automation.bi.TestAdminRunVolSearchBI</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_volsavesanpshotandview">
+                  </a> <!-- test_volsavesanpshotandview -->
+                  <span class="method-name">test_volsavesanpshotandview</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-BI-class-passed -->
+          <div class="suite-BI-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.givingforce.automation.bi.TestAdminRunPayrollLogBI</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_volsavesanpshotandview">
+                  </a> <!-- test_volsavesanpshotandview -->
+                  <span class="method-name">test_volsavesanpshotandview</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-BI-class-passed -->
+          <div class="suite-BI-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.givingforce.automation.bi.TestAdminRunVolFeedabackBI</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_volsavesanpshotandview">
+                  </a> <!-- test_volsavesanpshotandview -->
+                  <span class="method-name">test_volsavesanpshotandview</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-BI-class-passed -->
+        </div> <!-- panel BI -->
+        <div panel-name="test-xml-BI" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">/Users/rajeshpatil/GivingForce/git-repo/qa_automation/selenium-proj-v1/elcBI.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;http://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot; name=&quot;BI&quot;&gt;
+  &lt;test name=&quot;ELC Test&quot;&gt;
+    &lt;parameter name=&quot;property_file&quot; value=&quot;Properties_File5&quot;/&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;login&quot;/&gt;
+        &lt;include name=&quot;All&quot;/&gt;
+        &lt;include name=&quot;ELC&quot;/&gt;
+        &lt;include name=&quot;logout&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestBISanityCheck&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunVolOppBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunVolAppBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunVolFeedabackBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunVolSearchBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunVolSkillsBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunCharityBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunEmployee&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunCxVolBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunCxMFBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunCxPGBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunMatchingBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunMatchingTeamBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunPayrollInstructions&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunPayrollLogBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunVGBI&quot;/&gt;
+      &lt;class name=&quot;com.givingforce.automation.bi.TestAdminRunCorporateDonationAppBI&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- ELC Test --&gt;
+&lt;/suite&gt; &lt;!-- BI --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-BI" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for BI</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">ELC Test (18 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-BI" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for BI</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">Barclays</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volFeedBackBIDataValidation</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshot</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsaveview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">Britishgas</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volFeedBackBIDataValidation</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshot</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsaveview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">ELC</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volFeedBackBIDataValidation</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshot</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsaveview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">GUCCI</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volFeedBackBIDataValidation</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshot</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsaveview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">HSBC</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volFeedBackBIDataValidation</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshot</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsaveview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">RBS</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volFeedBackBIDataValidation</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshot</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsaveview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">YBS</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volFeedBackBIDataValidation</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshot</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_volsaveview</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-BI" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for BI</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_BI');
+function tableData_BI() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(10);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'test_volsavesanpshotandview')
+data.setCell(0, 2, 'com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI')
+data.setCell(0, 3, 30260274);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'test_volsavesanpshotandview')
+data.setCell(1, 2, 'com.givingforce.automation.bi.TestAdminRunVolFeedabackBI')
+data.setCell(1, 3, 2762873);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'test_volsavesanpshotandview')
+data.setCell(2, 2, 'com.givingforce.automation.bi.TestAdminRunVolOppBI')
+data.setCell(2, 3, 231414);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'test_volsavesanpshotandview')
+data.setCell(3, 2, 'com.givingforce.automation.bi.TestAdminRunPayrollLogBI')
+data.setCell(3, 3, 201934);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'test_volsavesanpshotandview')
+data.setCell(4, 2, 'com.givingforce.automation.bi.TestAdminRunVolSearchBI')
+data.setCell(4, 3, 194698);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'test_volsavesanpshotandview')
+data.setCell(5, 2, 'com.givingforce.automation.bi.TestAdminRunCharityBI')
+data.setCell(5, 3, 193507);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'test_volsavesanpshot')
+data.setCell(6, 2, 'com.givingforce.automation.bi.TestAdminRunVolSkillsBI')
+data.setCell(6, 3, 133575);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'test_volsaveview')
+data.setCell(7, 2, 'com.givingforce.automation.bi.TestAdminRunVolSkillsBI')
+data.setCell(7, 3, 124016);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'test_volFeedBackBIDataValidation')
+data.setCell(8, 2, 'com.givingforce.automation.bi.TestAdminRunVolFeedabackBI')
+data.setCell(8, 3, 71012);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'test_volsavesanpshotandview')
+data.setCell(9, 2, 'com.givingforce.automation.bi.TestAdminRunVolAppBI')
+data.setCell(9, 3, 13087);
+window.suiteTableData['BI']= { tableData: data, tableDiv: 'times-div-BI'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 9 hours</span>
+              <div id="times-div-BI">
+              </div> <!-- times-div-BI -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-BI" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for BI</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-BI" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">11 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.givingforce.automation.bi.TestAdminRunEmployee</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.givingforce.automation.bi.TestAdminRunCxVolBI</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.givingforce.automation.bi.TestAdminRunPayrollInstructions</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.givingforce.automation.bi.TestAdminRunMatchingBI</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.givingforce.automation.bi.TestAdminRunCxPGBI</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.givingforce.automation.bi.TestAdminRunCorporateDonationAppBI</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.givingforce.automation.bi.TestAdminRunCxMFBI</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.givingforce.automation.bi.TestAdminRunVGBI</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.givingforce.automation.bi.TestAdminRunVolOppBI</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">test_suggestCharityOpenTeam</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.givingforce.automation.bi.TestBISanityCheck</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">test_volSkillRunView</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.givingforce.automation.bi.TestAdminRunMatchingTeamBI</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">test_volsavesanpshotandview</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-BI" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.givingforce.automation.bi.TestAdminRunVolOppBI</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">updateDbProperties(Properties_File5)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">test_Login</span>
+                <span class="method-start">3256 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">test_volsavesanpshotandview</span>
+                <span class="method-start">21301 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeDriver</span>
+                <span class="method-start">252717 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.givingforce.automation.bi.TestAdminRunPayrollLogBI</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">updateDbProperties(Properties_File5)</span>
+                <span class="method-start">252959 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">test_Login</span>
+                <span class="method-start">255720 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">test_volsavesanpshotandview</span>
+                <span class="method-start">269607 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeDriver</span>
+                <span class="method-start">471541 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.givingforce.automation.bi.TestAdminRunVolAppBI</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">updateDbProperties(Properties_File5)</span>
+                <span class="method-start">471712 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">test_Login</span>
+                <span class="method-start">474997 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">test_volsavesanpshotandview</span>
+                <span class="method-start">495413 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeDriver</span>
+                <span class="method-start">508504 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">updateDbProperties(Properties_File5)</span>
+                <span class="method-start">508672 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">test_Login</span>
+                <span class="method-start">511435 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">test_volsavesanpshotandview</span>
+                <span class="method-start">524690 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeDriver</span>
+                <span class="method-start">30785055 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.givingforce.automation.bi.TestAdminRunVolFeedabackBI</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">updateDbProperties(Properties_File5)</span>
+                <span class="method-start">30788266 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">test_Login</span>
+                <span class="method-start">30792220 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">test_volsavesanpshotandview</span>
+                <span class="method-start">37604279 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeDriver</span>
+                <span class="method-start">40367153 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">test_Login</span>
+                <span class="method-start">40367435 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">test_volFeedBackBIDataValidation</span>
+                <span class="method-start">40388688 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeDriver</span>
+                <span class="method-start">40459701 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.givingforce.automation.bi.TestAdminRunVolSearchBI</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">updateDbProperties(Properties_File5)</span>
+                <span class="method-start">40459839 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">test_Login</span>
+                <span class="method-start">40462642 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">test_volsavesanpshotandview</span>
+                <span class="method-start">40474770 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeDriver</span>
+                <span class="method-start">40669468 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.givingforce.automation.bi.TestAdminRunVolSkillsBI</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">updateDbProperties(Properties_File5)</span>
+                <span class="method-start">40669608 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">test_Login</span>
+                <span class="method-start">40672299 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">test_volsavesanpshot</span>
+                <span class="method-start">40688878 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeDriver</span>
+                <span class="method-start">40822454 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">test_Login</span>
+                <span class="method-start">40822986 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">test_volsaveview</span>
+                <span class="method-start">40835905 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeDriver</span>
+                <span class="method-start">40959922 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.givingforce.automation.bi.TestAdminRunCharityBI</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">updateDbProperties(Properties_File5)</span>
+                <span class="method-start">40960073 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">test_Login</span>
+                <span class="method-start">40962788 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">test_volsavesanpshotandview</span>
+                <span class="method-start">40975006 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeDriver</span>
+                <span class="method-start">41168513 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+</html>

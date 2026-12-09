@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" name="Failed suite [BI and CX Bulk Upload test cases Run]">
+  <parameter name="property_file" value="Properties_File6"/>
+  <test name="Barclays Test ">
+    <parameter name="property_file" value="Properties_File2"/>
+    <groups>
+      <run>
+        <include name="login"/>
+        <include name="Barclays"/>
+        <include name="logout"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolAppBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+    </classes>
+  </test> <!-- Barclays Test  -->
+  <test name="Britishgas Test ">
+    <parameter name="property_file" value="Properties_File3"/>
+    <groups>
+      <run>
+        <include name="login"/>
+        <include name="BritishGas"/>
+        <include name="logout"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolAppBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+    </classes>
+  </test> <!-- Britishgas Test  -->
+  <test name="HSBC Test ">
+    <parameter name="property_file" value="Properties_File4"/>
+    <groups>
+      <run>
+        <include name="login"/>
+        <include name="HSBC"/>
+        <include name="logout"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolAppBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+    </classes>
+  </test> <!-- HSBC Test  -->
+  <test name="ELC Test">
+    <parameter name="property_file" value="Properties_File5"/>
+    <groups>
+      <run>
+        <include name="login"/>
+        <include name="ELC"/>
+        <include name="logout"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolAppBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+    </classes>
+  </test> <!-- ELC Test -->
+  <test name="YBS Test ">
+    <parameter name="property_file" value="Properties_File6"/>
+    <groups>
+      <run>
+        <include name="login"/>
+        <include name="YBS"/>
+        <include name="logout"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolAppBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+    </classes>
+  </test> <!-- YBS Test  -->
+  <test name="Barclays Test (failed)">
+    <parameter name="property_file" value="Properties_File2"/>
+    <groups>
+      <run>
+        <include name="login"/>
+        <include name="Barclays"/>
+        <include name="logout"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolAppBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+          <include name="updateDbProperties"/>
+          <include name="updateDbProperties"/>
+          <include name="updateDbProperties"/>
+          <include name="updateDbProperties"/>
+          <include name="test_Login"/>
+          <include name="test_Login"/>
+          <include name="test_Login"/>
+          <include name="test_Login"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolAppBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI">
+        <methods>
+          <include name="test_volsavesanpshot"/>
+          <include name="test_volsaveview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolSkillsBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI">
+        <methods>
+          <include name="test_volFeedBackBIDataValidation"/>
+          <include name="test_volsavesanpshotandview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolFeedabackBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolSearchBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI -->
+    </classes>
+  </test> <!-- Barclays Test (failed) -->
+  <test name="HSBC Test (failed)">
+    <parameter name="property_file" value="Properties_File4"/>
+    <groups>
+      <run>
+        <include name="login"/>
+        <include name="HSBC"/>
+        <include name="logout"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolAppBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+          <include name="updateDbProperties"/>
+          <include name="updateDbProperties"/>
+          <include name="updateDbProperties"/>
+          <include name="updateDbProperties"/>
+          <include name="test_Login"/>
+          <include name="test_Login"/>
+          <include name="test_Login"/>
+          <include name="test_Login"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolAppBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI">
+        <methods>
+          <include name="test_volsavesanpshot"/>
+          <include name="test_volsaveview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolSkillsBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI">
+        <methods>
+          <include name="test_volFeedBackBIDataValidation"/>
+          <include name="test_volsavesanpshotandview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolFeedabackBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolSearchBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI -->
+    </classes>
+  </test> <!-- HSBC Test (failed) -->
+  <test name="ELC Test(failed)">
+    <parameter name="property_file" value="Properties_File5"/>
+    <groups>
+      <run>
+        <include name="login"/>
+        <include name="ELC"/>
+        <include name="logout"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolAppBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+          <include name="updateDbProperties"/>
+          <include name="updateDbProperties"/>
+          <include name="updateDbProperties"/>
+          <include name="updateDbProperties"/>
+          <include name="test_Login"/>
+          <include name="test_Login"/>
+          <include name="test_Login"/>
+          <include name="test_Login"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolAppBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI">
+        <methods>
+          <include name="test_volsavesanpshot"/>
+          <include name="test_volsaveview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolSkillsBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI">
+        <methods>
+          <include name="test_volFeedBackBIDataValidation"/>
+          <include name="test_volsavesanpshotandview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolFeedabackBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolSearchBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI -->
+    </classes>
+  </test> <!-- ELC Test(failed) -->
+  <test name="YBS Test (failed)">
+    <parameter name="property_file" value="Properties_File6"/>
+    <groups>
+      <run>
+        <include name="login"/>
+        <include name="YBS"/>
+        <include name="logout"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolAppBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+          <include name="updateDbProperties"/>
+          <include name="updateDbProperties"/>
+          <include name="updateDbProperties"/>
+          <include name="updateDbProperties"/>
+          <include name="test_Login"/>
+          <include name="test_Login"/>
+          <include name="test_Login"/>
+          <include name="test_Login"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolAppBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI">
+        <methods>
+          <include name="test_volsavesanpshot"/>
+          <include name="test_volsaveview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolSkillsBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI">
+        <methods>
+          <include name="test_volFeedBackBIDataValidation"/>
+          <include name="test_volsavesanpshotandview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolFeedabackBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolSearchBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI -->
+    </classes>
+  </test> <!-- YBS Test (failed) -->
+</suite> <!-- Failed suite [BI and CX Bulk Upload test cases Run] -->

@@ -1,0 +1,68 @@
+{
+  "uid" : "d9bb11e0022088fb",
+  "name" : "test_volsavesanpshotandview",
+  "title" : "Run Charity BI Report and Save, publish & View snapshot",
+  "time" : {
+    "start" : 1565092511219,
+    "stop" : 1565092703495,
+    "duration" : 192276
+  },
+  "summary" : {
+    "attachments" : 0,
+    "steps" : 0
+  },
+  "failure" : null,
+  "description" : {
+    "value" : "This is Save, publish & View snapshot for Charity",
+    "type" : "TEXT"
+  },
+  "severity" : "NORMAL",
+  "status" : "PASSED",
+  "suite" : {
+    "uid" : "c0190c6714f330fe",
+    "name" : "BI and CX Bulk Upload test cases Run : HSBC Test [property_file=Properties_File4]",
+    "title" : "BI and CX Bulk Upload test cases Run : HSBC Test [property_file=Properties_File4]"
+  },
+  "steps" : [ ],
+  "attachments" : [ ],
+  "issues" : [ ],
+  "testIds" : [ ],
+  "labels" : [ {
+    "name" : "testSuite",
+    "value" : "BI and CX Bulk Upload test cases Run"
+  }, {
+    "name" : "testClass",
+    "value" : "com.givingforce.automation.bi.TestAdminRunCharityBI"
+  }, {
+    "name" : "language",
+    "value" : "JAVA"
+  }, {
+    "name" : "suite-name",
+    "value" : "BI and CX Bulk Upload test cases Run : HSBC Test [property_file=Properties_File4]"
+  }, {
+    "name" : "testGroup",
+    "value" : "HSBC Test "
+  }, {
+    "name" : "testMethod",
+    "value" : "test_volsavesanpshotandview"
+  }, {
+    "name" : "feature",
+    "value" : "BI Reports"
+  }, {
+    "name" : "host",
+    "value" : "laptop-rajeshpatil.local"
+  }, {
+    "name" : "thread",
+    "value" : "22436@laptop-rajeshpatil.local.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "TestNG"
+  }, {
+    "name" : "story",
+    "value" : "Charity BI"
+  }, {
+    "name" : "suite-title",
+    "value" : "BI and CX Bulk Upload test cases Run : HSBC Test [property_file=Properties_File4]"
+  } ],
+  "parameters" : [ ]
+}

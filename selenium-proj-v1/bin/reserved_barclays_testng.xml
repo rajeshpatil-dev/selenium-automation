@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Suite1" verbose="1">
+	<test name="p1 test">
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="Reserved" />
+				<include name="logout" />
+			</run>
+		</groups>
+		<packages>
+			<package name="com.givingforce.automation" />
+		</packages>
+		<classes>
+ 			<class name="com.givingforce.automation.vol.TestReservedIndividual" />
+			<class name="com.givingforce.automation.vol.TestReservedTeam" />
+		</classes>
+	</test>
+</suite>

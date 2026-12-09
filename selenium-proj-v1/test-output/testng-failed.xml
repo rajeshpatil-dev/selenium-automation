@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" name="Failed suite [Default suite]">
+  <test verbose="2" name="Default test">
+    <classes>
+      <class name="com.givingforce.automation.vol.TestOpenTeam"/>
+    </classes>
+  </test> <!-- Default test -->
+  <test name="Default test(failed)">
+    <classes>
+      <class name="com.givingforce.automation.vol.TestOpenTeam">
+        <methods>
+          <include name="test_CocaptionOpenTeamOpp"/>
+          <include name="test_VerifyFavoriteApp"/>
+          <include name="test_AddFlagOpenTeamOpp"/>
+          <include name="test_VGWithEditApplication"/>
+          <include name="test_AdminSearchWithinOpp"/>
+          <include name="test_joinWaitListOpenTeamOpp"/>
+          <include name="test_joinOpenTeamOpp"/>
+          <include name="test_ValidateContactEmailOpenTeamOpp"/>
+          <include name="test_addSearchAndApplyOpp"/>
+          <include name="test_cancelOpenTeamApp"/>
+          <include name="test_OpenTeamEditApplication"/>
+          <include name="test_ApplyHashtagOpenTeamOpp"/>
+          <include name="test_OpenTeamVerifyAnonymousMembers"/>
+          <include name="test_ApplicationMoveBack"/>
+          <include name="test_EditOpenTeam"/>
+          <include name="test_ValidateTeamSizeOpenTeamOpp"/>
+          <include name="test_provideFeedback"/>
+          <include name="test_AdminSetUnsetFavoriteApp"/>
+          <include name="test_OpenTeamWithMultipleTeamOpp"/>
+          <include name="test_OpenTeamSubAndFinishOpp"/>
+          <include name="test_OpenTeamVerifyTeamMembers"/>
+          <include name="test_OpenTeamSubmitAndSignupWithDoNotVG"/>
+          <include name="test_InLineMFWithOpenTeamSubmitAndSignup"/>
+          <include name="test_OpenTeamSubmitAndSignup"/>
+          <include name="test_WorkflowOpp"/>
+          <include name="test_ValidateBlankFieldTeamOpp"/>
+          <include name="test_WithdrawOpenTeamOpp"/>
+          <include name="test_DuplicateOpp"/>
+          <include name="test_SearchOpenTeam"/>
+          <include name="test_MessageAllOpp"/>
+          <include name="test_OpenTeamSubmitAndSignupWithVG"/>
+          <include name="test_OpportunityMoveBack"/>
+          <include name="test_ValidateStartAndEndTimeOpenTeamOpp"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.vol.TestOpenTeam -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

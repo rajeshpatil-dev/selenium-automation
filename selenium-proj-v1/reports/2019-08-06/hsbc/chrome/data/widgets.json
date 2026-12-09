@@ -1,0 +1,59 @@
+{
+  "hash" : "e7105c43ada45c9f6e0006854ef1a1d95249231d",
+  "plugins" : {
+    "total" : {
+      "statistic" : {
+        "total" : 9,
+        "passed" : 8,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 1,
+        "broken" : 0
+      },
+      "time" : {
+        "start" : 1565090899466,
+        "stop" : 1565092703495,
+        "duration" : 1804029
+      }
+    },
+    "defects" : {
+      "totalCount" : 1,
+      "items" : [ {
+        "count" : 1,
+        "uid" : "59687cb093e60672",
+        "message" : "AssertionError: The following asserts failed:\n\tNot able to select option",
+        "status" : "FAILED"
+      } ]
+    },
+    "xunit" : {
+      "totalCount" : 1,
+      "items" : [ {
+        "uid" : "c0190c6714f330fe",
+        "title" : "BI and CX Bulk Upload test cases Run : HSBC Test [property_file=Properties_File4]",
+        "statistic" : {
+          "total" : 9,
+          "passed" : 8,
+          "pending" : 0,
+          "canceled" : 0,
+          "failed" : 1,
+          "broken" : 0
+        }
+      } ]
+    },
+    "behaviors" : {
+      "totalCount" : 1,
+      "items" : [ {
+        "title" : "BI Reports",
+        "statistic" : {
+          "total" : 9,
+          "passed" : 8,
+          "pending" : 0,
+          "canceled" : 0,
+          "failed" : 1,
+          "broken" : 0
+        }
+      } ]
+    },
+    "environment" : [ ]
+  }
+}

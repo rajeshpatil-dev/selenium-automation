@@ -1,0 +1,36 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="BI and CX Bulk Upload test cases Run" verbose="1">
+<test name="Barclays Test " preserve-order="true">
+	 <parameter name="property_file" value="Properties_File2"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="All" /> 
+				<include name="Barclays" />
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+	<!-- <class name="com.givingforce.automation.bi.TestBISanityCheck" /> 
+	<class name="com.givingforce.automation.bi.TestAdminRunCxPGBI" /> -->
+ <class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI" /> 	
+		<class name="com.givingforce.automation.bi.TestAdminRunVolOppBI" /> 
+			 <class name="com.givingforce.automation.bi.TestAdminRunVolAppBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI" /> 	 
+			<class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunCharityBI" />
+			 <class name="com.givingforce.automation.bi.TestAdminRunEmployee" />
+			<class name="com.givingforce.automation.bi.TestAdminRunCxVolBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunCxMFBI" />
+			<class name="com.givingforce.automation.bi.TestAdminRunMatchingBI" />  
+			<class name="com.givingforce.automation.bi.TestAdminRunMatchingTeamBI" /> 
+			<class name="com.givingforce.automation.bi.TestAdminRunPayrollInstructions" />  
+			<class name="com.givingforce.automation.bi.TestAdminRunPayrollLogBI" />  
+			<class name="com.givingforce.automation.bi.TestAdminRunVGBI" />  
+			<class name="com.givingforce.automation.bi.TestAdminRunCorporateDonationAppBI" /> 
+			<class name="com.givingforce.automation.bi.TestAdminRunEmployeeWithoutOrgLevel" /> 
+			<class name="com.givingforce.automation.bi.TestAdminRunAdminWithOrgLevel" /> 
+	</classes>
+	</test>
+</suite> 

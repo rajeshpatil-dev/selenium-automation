@@ -1,0 +1,68 @@
+{
+  "uid" : "21efef6be16e241f",
+  "name" : "test_volsavesanpshotandview",
+  "title" : "Run Volunteering Feedback All BI Report and Save, publish & View snapshot",
+  "time" : {
+    "start" : 1565108228371,
+    "stop" : 1565108466384,
+    "duration" : 238013
+  },
+  "summary" : {
+    "attachments" : 0,
+    "steps" : 0
+  },
+  "failure" : null,
+  "description" : {
+    "value" : "This is Save, publish & View snapshot for Volunteering Feedback All",
+    "type" : "TEXT"
+  },
+  "severity" : "NORMAL",
+  "status" : "PASSED",
+  "suite" : {
+    "uid" : "b843df63990863e1",
+    "name" : "BI and CX Bulk Upload test cases Run : Britishgas Test [property_file=Properties_File3]",
+    "title" : "BI and CX Bulk Upload test cases Run : Britishgas Test [property_file=Properties_File3]"
+  },
+  "steps" : [ ],
+  "attachments" : [ ],
+  "issues" : [ ],
+  "testIds" : [ ],
+  "labels" : [ {
+    "name" : "testSuite",
+    "value" : "BI and CX Bulk Upload test cases Run"
+  }, {
+    "name" : "testGroup",
+    "value" : "Britishgas Test "
+  }, {
+    "name" : "suite-name",
+    "value" : "BI and CX Bulk Upload test cases Run : Britishgas Test [property_file=Properties_File3]"
+  }, {
+    "name" : "language",
+    "value" : "JAVA"
+  }, {
+    "name" : "testMethod",
+    "value" : "test_volsavesanpshotandview"
+  }, {
+    "name" : "suite-title",
+    "value" : "BI and CX Bulk Upload test cases Run : Britishgas Test [property_file=Properties_File3]"
+  }, {
+    "name" : "testClass",
+    "value" : "com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI"
+  }, {
+    "name" : "story",
+    "value" : "Volunteering Feedback All BI"
+  }, {
+    "name" : "feature",
+    "value" : "BI Reports"
+  }, {
+    "name" : "host",
+    "value" : "laptop-rajeshpatil.local"
+  }, {
+    "name" : "thread",
+    "value" : "24393@laptop-rajeshpatil.local.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "TestNG"
+  } ],
+  "parameters" : [ ]
+}

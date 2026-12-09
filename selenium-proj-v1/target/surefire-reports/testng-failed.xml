@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" verbose="0" name="Failed suite [BI]">
+  <parameter name="property_file" value="Properties_File5"/>
+  <test name="ELC Test">
+    <parameter name="property_file" value="Properties_File5"/>
+    <groups>
+      <run>
+        <include name="login"/>
+        <include name="All"/>
+        <include name="ELC"/>
+        <include name="logout"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.givingforce.automation.bi.TestBISanityCheck"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolOppBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolAppBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunCharityBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunEmployee"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunCxVolBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunCxMFBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunCxPGBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunMatchingBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunMatchingTeamBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunPayrollInstructions"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunPayrollLogBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunVGBI"/>
+      <class name="com.givingforce.automation.bi.TestAdminRunCorporateDonationAppBI"/>
+    </classes>
+  </test> <!-- ELC Test -->
+  <test name="ELC Test(failed)">
+    <parameter name="property_file" value="Properties_File5"/>
+    <groups>
+      <run>
+        <include name="login"/>
+        <include name="All"/>
+        <include name="ELC"/>
+        <include name="logout"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+          <include name="updateDbProperties"/>
+          <include name="closeDriver"/>
+          <include name="test_Login"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI">
+        <methods>
+          <include name="updateDbProperties"/>
+          <include name="closeDriver"/>
+          <include name="test_Login"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolSkillsBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunCharityBI">
+        <methods>
+          <include name="updateDbProperties"/>
+          <include name="closeDriver"/>
+          <include name="test_Login"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunCharityBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolOppBI">
+        <methods>
+          <include name="updateDbProperties"/>
+          <include name="closeDriver"/>
+          <include name="test_Login"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolOppBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI">
+        <methods>
+          <include name="updateDbProperties"/>
+          <include name="closeDriver"/>
+          <include name="test_Login"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolSearchBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI">
+        <methods>
+          <include name="test_volFeedBackBIDataValidation"/>
+          <include name="updateDbProperties"/>
+          <include name="closeDriver"/>
+          <include name="test_Login"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolFeedabackBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunPayrollLogBI">
+        <methods>
+          <include name="updateDbProperties"/>
+          <include name="closeDriver"/>
+          <include name="test_Login"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunPayrollLogBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolAppBI">
+        <methods>
+          <include name="test_volsavesanpshotandview"/>
+          <include name="updateDbProperties"/>
+          <include name="closeDriver"/>
+          <include name="test_Login"/>
+        </methods>
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolAppBI -->
+    </classes>
+  </test> <!-- ELC Test(failed) -->
+</suite> <!-- Failed suite [BI] -->

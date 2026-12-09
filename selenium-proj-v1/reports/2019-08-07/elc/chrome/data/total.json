@@ -1,0 +1,15 @@
+{
+  "statistic" : {
+    "total" : 10,
+    "passed" : 7,
+    "pending" : 0,
+    "canceled" : 0,
+    "failed" : 1,
+    "broken" : 2
+  },
+  "time" : {
+    "start" : 1565112601499,
+    "stop" : 1565153738697,
+    "duration" : 41137198
+  }
+}

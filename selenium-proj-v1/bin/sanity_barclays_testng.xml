@@ -1,0 +1,26 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Suite1" verbose="1">
+	<test name="p1 test">
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="Sanity" />
+				<include name="logout" />
+			</run>
+		</groups>
+		<packages>
+			<package name="com.givingforce.automation" />
+		</packages>
+		<classes>
+ 			<class name="com.givingforce.automation.vol.TestSearchAndEditOpenTeam" />
+			<class name="com.givingforce.automation.vol.TestOpenIndividual" />
+			<class name="com.givingforce.automation.vol.TestOpenTeam" />
+			<class name="com.givingforce.automation.vol.TestRecordedIndividual" />
+			<class name="com.givingforce.automation.vol.TestRecordedTeam" />
+			<class name="com.givingforce.automation.vol.TestReservedIndividual" />
+			<class name="com.givingforce.automation.vol.TestReservedTeam" />
+			<class name="com.givingforce.automation.vol.TestEditOpenIndOpp" />
+			<class name="com.givingforce.automation.vol.TestEditOpenTeamOpp" />
+		</classes>
+	</test>
+</suite>

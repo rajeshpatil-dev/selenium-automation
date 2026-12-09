@@ -1,0 +1,108 @@
+{
+  "hosts" : [ {
+    "title" : "laptop-rajeshpatil.local",
+    "threads" : [ {
+      "title" : "24393@laptop-rajeshpatil.local.main(1)",
+      "testCases" : [ {
+        "uid" : "f1f8109754d300c7",
+        "name" : "test_volsavesanpshotandview",
+        "title" : "Run Volunteering Opportunity BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565095590214,
+          "stop" : 1565098543007,
+          "duration" : 2952793
+        },
+        "severity" : "NORMAL",
+        "status" : "BROKEN"
+      }, {
+        "uid" : "4e334284a2b943c2",
+        "name" : "test_volsavesanpshotandview",
+        "title" : "Run Volunteering Application BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565101411007,
+          "stop" : 1565108197094,
+          "duration" : 6786087
+        },
+        "severity" : "NORMAL",
+        "status" : "BROKEN"
+      }, {
+        "uid" : "21efef6be16e241f",
+        "name" : "test_volsavesanpshotandview",
+        "title" : "Run Volunteering Feedback All BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565108228371,
+          "stop" : 1565108466384,
+          "duration" : 238013
+        },
+        "severity" : "NORMAL",
+        "status" : "PASSED"
+      }, {
+        "uid" : "cb7f0c282af764c",
+        "name" : "test_volsavesanpshotandview",
+        "title" : "Run Volunteering Feedback BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565108489480,
+          "stop" : 1565108739558,
+          "duration" : 250078
+        },
+        "severity" : "NORMAL",
+        "status" : "PASSED"
+      }, {
+        "uid" : "2b58ee4b97943135",
+        "name" : "test_volFeedBackBIDataValidation",
+        "title" : "Run Volunteering Feedback BI Report And Validate Data Based on Optional Filter",
+        "time" : {
+          "start" : 1565108759151,
+          "stop" : 1565108828832,
+          "duration" : 69681
+        },
+        "severity" : "NORMAL",
+        "status" : "FAILED"
+      }, {
+        "uid" : "54bf65761f1771d6",
+        "name" : "test_volsavesanpshotandview",
+        "title" : "Run Volunteering Search BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565108852482,
+          "stop" : 1565109049711,
+          "duration" : 197229
+        },
+        "severity" : "NORMAL",
+        "status" : "PASSED"
+      }, {
+        "uid" : "1f7ca8d81306fc89",
+        "name" : "test_volsavesanpshot",
+        "title" : "Run Volunteering Skill BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565109081870,
+          "stop" : 1565109234102,
+          "duration" : 152232
+        },
+        "severity" : "NORMAL",
+        "status" : "PASSED"
+      }, {
+        "uid" : "af32a5e76285d139",
+        "name" : "test_volsaveview",
+        "title" : "Run Volunteering Skill BI Report and Verify Data View with optional filter",
+        "time" : {
+          "start" : 1565109256314,
+          "stop" : 1565109379884,
+          "duration" : 123570
+        },
+        "severity" : "NORMAL",
+        "status" : "PASSED"
+      }, {
+        "uid" : "ca39c307194a3b87",
+        "name" : "test_volsavesanpshotandview",
+        "title" : "Run Charity BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565109405519,
+          "stop" : 1565109647385,
+          "duration" : 241866
+        },
+        "severity" : "NORMAL",
+        "status" : "PASSED"
+      } ]
+    } ]
+  } ]
+}

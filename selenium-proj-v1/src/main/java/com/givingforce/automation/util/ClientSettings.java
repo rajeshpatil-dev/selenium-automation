@@ -1,0 +1,6 @@
+package com.givingforce.automation.util;
+
+public enum ClientSettings {
+    volunteering_type, is_display_uservol_search_filter, is_move_vol_app_manually, is_vol_grant_enabled, is_vol_items_available, vg_apply_upto_vol_stage, volunteering_skipped_stages, vol_charity_feedback, vol_emergency_contact_support_enabled, vol_employee_can_edit_app_less_than_stage, vol_employee_can_edit_app_upto_days, vol_feedback_form_story_field, vol_feedback_reminder, vol_feedback_timeout, vol_inkind_multicurrency, vol_is_send_ical_invitation, vol_record_provide_location_details, vol_risk_approval, vol_risk_assessment, vol_risk_assessment_reminder, vol_search_charity_by_employee_country, vol_start_reminder, vol_can_join_team, coding_fields_vol, calculate_estimated_hours
+
+}

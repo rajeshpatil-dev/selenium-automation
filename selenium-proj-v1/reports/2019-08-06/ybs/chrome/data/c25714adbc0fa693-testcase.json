@@ -1,0 +1,68 @@
+{
+  "uid" : "c25714adbc0fa693",
+  "name" : "test_volsaveview",
+  "title" : "Run Volunteering Skill BI Report and Verify Data View with optional filter",
+  "time" : {
+    "start" : 1565086716634,
+    "stop" : 1565086828784,
+    "duration" : 112150
+  },
+  "summary" : {
+    "attachments" : 0,
+    "steps" : 0
+  },
+  "failure" : null,
+  "description" : {
+    "value" : "This is Verify Data View for Volunteering Skill with optional filter",
+    "type" : "TEXT"
+  },
+  "severity" : "NORMAL",
+  "status" : "PASSED",
+  "suite" : {
+    "uid" : "ef23d07461eedf98",
+    "name" : "BI and CX Bulk Upload test cases Run : YBS Test [property_file=Properties_File6]",
+    "title" : "BI and CX Bulk Upload test cases Run : YBS Test [property_file=Properties_File6]"
+  },
+  "steps" : [ ],
+  "attachments" : [ ],
+  "issues" : [ ],
+  "testIds" : [ ],
+  "labels" : [ {
+    "name" : "testSuite",
+    "value" : "BI and CX Bulk Upload test cases Run"
+  }, {
+    "name" : "thread",
+    "value" : "19892@laptop-rajeshpatil.local.main(1)"
+  }, {
+    "name" : "testClass",
+    "value" : "com.givingforce.automation.bi.TestAdminRunVolSkillsBI"
+  }, {
+    "name" : "language",
+    "value" : "JAVA"
+  }, {
+    "name" : "testMethod",
+    "value" : "test_volsaveview"
+  }, {
+    "name" : "suite-title",
+    "value" : "BI and CX Bulk Upload test cases Run : YBS Test [property_file=Properties_File6]"
+  }, {
+    "name" : "story",
+    "value" : "Volunteering Skill Verify Data View"
+  }, {
+    "name" : "feature",
+    "value" : "BI Reports"
+  }, {
+    "name" : "host",
+    "value" : "laptop-rajeshpatil.local"
+  }, {
+    "name" : "framework",
+    "value" : "TestNG"
+  }, {
+    "name" : "testGroup",
+    "value" : "YBS Test "
+  }, {
+    "name" : "suite-name",
+    "value" : "BI and CX Bulk Upload test cases Run : YBS Test [property_file=Properties_File6]"
+  } ],
+  "parameters" : [ ]
+}

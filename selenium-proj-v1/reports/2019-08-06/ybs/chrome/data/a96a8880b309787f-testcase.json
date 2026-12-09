@@ -1,0 +1,68 @@
+{
+  "uid" : "a96a8880b309787f",
+  "name" : "test_volsavesanpshotandview",
+  "title" : "Run Volunteering Opportunity BI Report and Save, publish & View snapshot",
+  "time" : {
+    "start" : 1565083996621,
+    "stop" : 1565084197419,
+    "duration" : 200798
+  },
+  "summary" : {
+    "attachments" : 0,
+    "steps" : 0
+  },
+  "failure" : null,
+  "description" : {
+    "value" : "This is Save, publish & View snapshot for Volunteering Opportunity",
+    "type" : "TEXT"
+  },
+  "severity" : "NORMAL",
+  "status" : "PASSED",
+  "suite" : {
+    "uid" : "ef23d07461eedf98",
+    "name" : "BI and CX Bulk Upload test cases Run : YBS Test [property_file=Properties_File6]",
+    "title" : "BI and CX Bulk Upload test cases Run : YBS Test [property_file=Properties_File6]"
+  },
+  "steps" : [ ],
+  "attachments" : [ ],
+  "issues" : [ ],
+  "testIds" : [ ],
+  "labels" : [ {
+    "name" : "testSuite",
+    "value" : "BI and CX Bulk Upload test cases Run"
+  }, {
+    "name" : "thread",
+    "value" : "19892@laptop-rajeshpatil.local.main(1)"
+  }, {
+    "name" : "language",
+    "value" : "JAVA"
+  }, {
+    "name" : "suite-title",
+    "value" : "BI and CX Bulk Upload test cases Run : YBS Test [property_file=Properties_File6]"
+  }, {
+    "name" : "testMethod",
+    "value" : "test_volsavesanpshotandview"
+  }, {
+    "name" : "feature",
+    "value" : "BI Reports"
+  }, {
+    "name" : "host",
+    "value" : "laptop-rajeshpatil.local"
+  }, {
+    "name" : "story",
+    "value" : "Volunteering Opportunity BI"
+  }, {
+    "name" : "framework",
+    "value" : "TestNG"
+  }, {
+    "name" : "testClass",
+    "value" : "com.givingforce.automation.bi.TestAdminRunVolOppBI"
+  }, {
+    "name" : "testGroup",
+    "value" : "YBS Test "
+  }, {
+    "name" : "suite-name",
+    "value" : "BI and CX Bulk Upload test cases Run : YBS Test [property_file=Properties_File6]"
+  } ],
+  "parameters" : [ ]
+}

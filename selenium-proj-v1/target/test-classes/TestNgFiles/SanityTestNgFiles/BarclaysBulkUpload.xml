@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Automation test cases Run For Barclays BulkUpload" verbose="1">
+	 <test name="Validation test" preserve-order="true">
+	 <parameter name="property_file" value="Properties_File2"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="Barclays" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			<class name="com.givingforce.automation.cx.TestBulkUpload" />
+	</classes>
+	</test>
+</suite> 

@@ -1,0 +1,452 @@
+[DEBUG] 2017-03-01 11:36:15,324 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[DEBUG] 2017-03-01 11:48:02,799 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 11:48:06,017 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 11:48:16,257 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.Qtb57P}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: cea7fcdb9940cb0ee0a30febbbe3deec
+[DEBUG] 2017-03-01 11:48:16,258 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 11:48:17,456 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 11:48:19,213 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 11:48:20,180 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 11:48:21,600 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 11:48:29,325 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-03-01 11:58:28,990 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 11:58:32,220 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 11:58:42,459 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.qam12V}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 63a47554e2631c8310b0fb2e5f900470
+[DEBUG] 2017-03-01 11:58:42,462 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 11:58:43,904 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 11:58:46,071 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 11:58:47,166 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 11:58:48,504 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 11:58:56,190 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-03-01 12:05:57,984 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 12:06:00,612 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[INFO] 2017-03-01 12:06:02,678 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[DEBUG] 2017-03-01 12:06:02,679 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 12:06:04,023 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 12:06:06,263 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 12:06:07,286 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 12:06:08,636 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 12:06:16,310 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-03-01 13:06:13,597 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 13:06:16,846 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 13:06:27,112 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.4XaBL1}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 61054ed54e3011e3bdd72a5f1bc8863d
+[DEBUG] 2017-03-01 13:06:27,113 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 13:06:28,613 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 13:06:30,810 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 13:06:31,871 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 13:06:33,246 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 13:06:40,907 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-03-01 13:08:53,067 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 13:08:55,633 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[INFO] 2017-03-01 13:08:57,711 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[DEBUG] 2017-03-01 13:08:57,712 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 13:08:58,933 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 13:09:00,880 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 13:09:01,872 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 13:09:03,189 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 13:09:10,835 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-03-01 13:13:51,314 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 13:13:54,241 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[INFO] 2017-03-01 13:13:56,492 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[DEBUG] 2017-03-01 13:13:56,494 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 13:13:57,945 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 13:14:00,170 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 13:14:01,327 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 13:14:02,836 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 13:14:10,663 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(292) Click Contiune Button
+[DEBUG] 2017-03-01 13:17:31,920 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 13:17:35,214 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 13:17:45,576 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.IlpD8S}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: f12a0f57ea00bcd33c0b09fd8f82133c
+[DEBUG] 2017-03-01 13:17:45,581 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 13:17:47,113 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 13:17:49,531 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 13:17:54,318 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 13:17:55,742 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 13:18:03,470 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(292) Click Contiune Button
+[DEBUG] 2017-03-01 13:19:58,643 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 13:20:00,671 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 13:20:12,115 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.jxrGaN}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 98d236b3bd74703ac2465dacb97b9e4e
+[DEBUG] 2017-03-01 13:20:12,116 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 13:20:13,546 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 13:20:15,991 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 13:20:17,216 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 13:20:18,679 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 13:20:26,414 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-03-01 14:31:03,397 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 14:31:06,576 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 14:31:16,661 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Apples-MacBook-Pro.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.XxK430}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 500a429cdbb283e129dfe2014b8aef4e
+[DEBUG] 2017-03-01 14:31:16,662 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 14:31:17,871 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 14:31:19,541 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 14:31:20,388 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 14:31:21,875 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 14:31:29,664 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-03-01 15:07:39,068 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 15:07:42,424 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 15:07:52,673 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.n1dxIP}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: f2a93a9d29605ad973b48063fd37805e
+[DEBUG] 2017-03-01 15:07:52,676 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 15:07:54,067 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 15:07:56,356 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 15:07:57,568 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 15:07:59,081 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 15:08:06,937 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-03-01 15:08:06,947 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[DEBUG] 2017-03-01 15:13:04,777 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 15:13:08,233 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 15:13:18,427 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.KSwqjg}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: a413d08e87ee05fa17c1c5ef9c24dbb0
+[DEBUG] 2017-03-01 15:13:18,431 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 15:13:19,881 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 15:13:22,138 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 15:13:23,283 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 15:13:23,539 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 15:13:32,775 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-03-01 15:13:32,897 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[DEBUG] 2017-03-01 15:16:51,460 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 15:16:54,755 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 15:17:04,968 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.PoY6G0}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 325683c372c4f78e64cf9a9c5652afab
+[DEBUG] 2017-03-01 15:17:04,969 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 15:17:06,350 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 15:17:08,547 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 15:17:09,644 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 15:17:11,123 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 15:17:18,981 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-03-01 15:17:19,895 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 15:17:21,909 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 15:17:31,922 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.PoY6G0}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 325683c372c4f78e64cf9a9c5652afab
+[DEBUG] 2017-03-01 15:17:31,923 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 15:17:33,292 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 15:17:35,447 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 15:17:36,533 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 15:17:37,968 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 15:17:45,735 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[ERROR] 2017-03-01 15:17:45,736 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(306) java.lang.AssertionError: Lists differ at element [0]: Please enter a valid contact email != Please enter a valid contact emails expected [Please enter a valid contact email] but found [Please enter a valid contact emails]
+[DEBUG] 2017-03-01 15:27:48,495 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 15:27:50,941 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 15:28:02,401 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.fk9k4C}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 3866c9608583232541548c688f7beb92
+[DEBUG] 2017-03-01 15:28:02,402 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 15:28:03,724 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 15:28:05,759 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 15:28:06,785 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 15:28:08,179 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 15:28:15,924 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-03-01 15:28:16,833 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 15:28:18,667 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 15:28:28,684 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.fk9k4C}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 3866c9608583232541548c688f7beb92
+[DEBUG] 2017-03-01 15:28:28,685 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 15:28:29,924 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 15:28:31,896 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 15:28:32,923 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 15:28:34,251 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 15:28:42,003 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[ERROR] 2017-03-01 15:28:42,004 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(306) java.lang.AssertionError: Lists differ at element [0]: Please enter a valid contact email != Please enter a valid contact emails expected [Please enter a valid contact email] but found [Please enter a valid contact emails]
+[DEBUG] 2017-03-01 15:53:46,741 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 15:53:50,115 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 15:54:00,332 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.wtiz8y}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 288dcc1509267b11ab9fae849ce46290
+[DEBUG] 2017-03-01 15:54:00,333 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 15:54:01,827 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 15:54:04,089 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 15:54:05,283 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 15:54:06,879 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 15:54:14,792 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-03-01 15:54:15,720 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 15:54:17,871 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 15:54:27,897 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.wtiz8y}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 288dcc1509267b11ab9fae849ce46290
+[DEBUG] 2017-03-01 15:54:27,897 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 15:54:29,382 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 15:54:31,604 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 15:54:32,874 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 15:54:34,324 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 15:54:42,124 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[ERROR] 2017-03-01 15:54:42,126 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(306) java.lang.AssertionError: Lists differ at element [0]: Please enter a valid contact email != Please enter a valid contact emails expected [Please enter a valid contact email] but found [Please enter a valid contact emails]
+[DEBUG] 2017-03-01 15:56:44,461 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 15:56:47,601 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 15:56:57,687 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.3VQ8fO}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 55d5dc4d75e185edccf58b29a3073a9f
+[DEBUG] 2017-03-01 15:56:57,688 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 15:56:59,119 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 15:57:01,200 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 15:57:02,252 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 15:57:03,724 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 15:57:11,581 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[DEBUG] 2017-03-01 15:57:12,492 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 15:57:14,461 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 15:57:24,477 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.3VQ8fO}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 55d5dc4d75e185edccf58b29a3073a9f
+[DEBUG] 2017-03-01 15:57:24,477 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 15:57:25,788 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 15:57:29,727 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 15:57:30,777 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 15:57:32,128 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 15:57:39,777 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[ERROR] 2017-03-01 15:57:39,778 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(306) java.lang.AssertionError: Lists differ at element [0]: Please enter a valid contact email != Please enter a valid contact emails expected [Please enter a valid contact email] but found [Please enter a valid contact emails]
+[DEBUG] 2017-03-01 16:04:09,382 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 16:04:12,773 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 16:04:22,828 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.GTzWY0}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: e526831400f82242528cb9a81171bdd4
+[DEBUG] 2017-03-01 16:04:22,829 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 16:04:24,352 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 16:04:26,793 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 16:04:28,019 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 16:04:29,497 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 16:04:37,278 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(291) Click Contiune Button
+[ERROR] 2017-03-01 16:04:37,281 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(306) java.lang.AssertionError: Lists differ at element [0]: Please enter a valid contact email !=  expected [Please enter a valid contact email] but found []
+[DEBUG] 2017-03-01 16:05:41,217 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 16:05:44,664 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 16:05:54,707 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.HfLQJl}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 075c5192329b4621d7df5af89e0d4474
+[DEBUG] 2017-03-01 16:05:54,708 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 16:05:56,302 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 16:05:58,481 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 16:05:59,583 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 16:06:01,026 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[ERROR] 2017-03-01 16:06:17,799 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(306) java.lang.AssertionError: null: lists don't have the same size expected [0] but found [1]
+[DEBUG] 2017-03-01 16:09:51,043 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 16:09:54,613 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 16:10:04,877 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.yYYehc}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: f3f1a22d201010a39debbd3ebcb0c4ca
+[DEBUG] 2017-03-01 16:10:04,881 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 16:10:06,364 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 16:10:08,678 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 16:10:09,830 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 16:10:11,286 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[ERROR] 2017-03-01 16:10:28,055 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(306) java.lang.AssertionError: null: lists don't have the same size expected [0] but found [1]
+[DEBUG] 2017-03-01 16:11:34,516 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 16:11:37,743 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 16:11:47,790 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.Qo0Zpj}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: c65740dba39f78effb60e2b26b300099
+[DEBUG] 2017-03-01 16:11:47,791 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 16:11:49,379 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 16:11:51,820 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 16:11:53,045 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 16:11:54,497 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[ERROR] 2017-03-01 16:12:11,289 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(306) java.lang.AssertionError: null: lists don't have the same size expected [0] but found [1]
+[DEBUG] 2017-03-01 16:12:14,227 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(263) Reserve Individual Opportunity Created:VOL503661-46
+[DEBUG] 2017-03-01 16:15:40,454 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 16:15:43,758 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 16:15:53,931 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.UNv9Ec}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: c6756fea5e6dc5e46f30c748725eb4fe
+[DEBUG] 2017-03-01 16:15:53,933 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 16:15:55,340 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 16:15:57,577 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 16:15:58,602 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 16:15:59,950 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-03-01 16:16:09,086 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(263) Reserve Individual Opportunity Created:VOL503661-47
+[DEBUG] 2017-03-01 16:16:55,412 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 16:16:58,575 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 16:17:08,606 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.4SVzu0}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 27bd1619ec591180559697413fef2d68
+[DEBUG] 2017-03-01 16:17:08,607 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 16:17:10,088 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 16:17:12,105 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 16:17:13,150 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 16:17:14,530 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[ERROR] 2017-03-01 16:17:31,150 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(311) java.lang.AssertionError: null: lists don't have the same size expected [0] but found [1]
+[DEBUG] 2017-03-01 16:20:40,467 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 16:20:43,600 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 16:20:53,839 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.F7wq3j}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 16384db0a588cd89f3d1fcaf49919a97
+[DEBUG] 2017-03-01 16:20:53,843 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 16:20:55,169 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 16:20:57,200 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 16:20:58,209 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 16:20:59,576 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[ERROR] 2017-03-01 16:21:16,268 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(311) java.lang.AssertionError: null: lists don't have the same size expected [0] but found [1]
+[DEBUG] 2017-03-01 16:22:22,988 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 16:22:26,110 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 16:22:36,187 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.HcVjNt}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 3826825fff7f33be2582a5652ecb5d08
+[DEBUG] 2017-03-01 16:22:36,188 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 16:22:37,566 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 16:22:39,800 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 16:22:40,825 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 16:22:42,192 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 16:22:49,927 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(296) Click Contiune Button
+[DEBUG] 2017-03-01 16:24:36,106 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 16:24:39,279 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 16:24:49,459 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.AUCfEq}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 86304fbc51e0a33b60b71c62c292667f
+[DEBUG] 2017-03-01 16:24:49,460 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 16:24:50,851 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 16:24:52,914 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 16:24:53,982 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 16:24:55,386 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-03-01 16:25:04,761 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(263) Reserve Individual Opportunity Created:VOL503661-48
+[DEBUG] 2017-03-01 16:37:38,548 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 16:37:42,003 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 16:37:52,203 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.dbMImQ}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 36929190027dc57581583aa9470979ca
+[DEBUG] 2017-03-01 16:37:52,204 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 16:37:53,602 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 16:37:55,717 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 16:37:56,772 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 16:37:58,305 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[DEBUG] 2017-03-01 16:38:07,941 com.givingforce.automation.pages.VoIndividualOpprtunity doConfirm(263) Reserve Individual Opportunity Created:VOL503661-49
+[DEBUG] 2017-03-01 16:40:16,452 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 16:40:19,852 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 16:40:30,147 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.1eBXPg}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 63d5202e49b9605a3a0a67330c4e71f7
+[DEBUG] 2017-03-01 16:40:30,148 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 16:40:31,563 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 16:40:33,685 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 16:40:34,770 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 16:40:36,338 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[ERROR] 2017-03-01 16:40:41,127 com.givingforce.automation.pages.VoIndividualOpprtunity tagselect(197) org.openqa.selenium.ElementNotVisibleException: element not visible
+  (Session info: chrome=56.0.2924.87)
+  (Driver info: chromedriver=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9),platform=Mac OS X 10.12.3 x86_64) (WARNING: The server did not provide any stacktrace information)
+Command duration or timeout: 36 milliseconds
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.1eBXPg}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 63d5202e49b9605a3a0a67330c4e71f7
+[INFO] 2017-03-01 16:40:44,334 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(296) Click Contiune Button
+[DEBUG] 2017-03-01 16:44:13,512 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 16:44:16,073 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 16:44:27,596 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.Dvqx3U}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 73bd26db6e9cafaee61463bd4487378d
+[DEBUG] 2017-03-01 16:44:27,598 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 16:44:29,128 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 16:44:31,445 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 16:44:32,648 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 16:44:34,407 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 16:44:42,729 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(296) Click Contiune Button
+[DEBUG] 2017-03-01 16:44:43,649 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-01 16:44:45,928 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[ERROR] 2017-03-01 16:44:55,971 com.givingforce.automation.pages.LoginPage logIn(38) org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.linkText: Sign out of the other session (tried for 2 second(s) with 500 MILLISECONDS interval)
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.18', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.Dvqx3U}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 73bd26db6e9cafaee61463bd4487378d
+[DEBUG] 2017-03-01 16:44:55,971 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-01 16:44:57,423 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-01 16:44:59,638 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-01 16:45:00,787 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-01 16:45:02,340 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[INFO] 2017-03-01 16:45:10,129 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(296) Click Contiune Button
+[ERROR] 2017-03-01 16:45:10,130 com.givingforce.automation.pages.VoIndividualOpprtunity submitOpprtunityDetails(311) java.lang.AssertionError: Lists differ at element [0]: Please enter a valid contact email != Please enter a valid contact emails expected [Please enter a valid contact email] but found [Please enter a valid contact emails]

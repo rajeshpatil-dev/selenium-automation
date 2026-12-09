@@ -1,0 +1,244 @@
+{
+  "features" : [ {
+    "title" : "BI Reports",
+    "statistic" : {
+      "total" : 10,
+      "passed" : 7,
+      "pending" : 0,
+      "canceled" : 0,
+      "failed" : 1,
+      "broken" : 2
+    },
+    "stories" : [ {
+      "uid" : "59e775777296a428",
+      "title" : "Volunteering Opportunity BI",
+      "statistic" : {
+        "total" : 1,
+        "passed" : 1,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 0,
+        "broken" : 0
+      },
+      "testCases" : [ {
+        "uid" : "969452c8cd497b11",
+        "name" : "test_volsavesanpshotandview",
+        "title" : "Run Volunteering Opportunity BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565112601499,
+          "stop" : 1565112822900,
+          "duration" : 221401
+        },
+        "severity" : "NORMAL",
+        "status" : "PASSED"
+      } ]
+    }, {
+      "uid" : "3cd6652fef71eca0",
+      "title" : "Payroll Log BI",
+      "statistic" : {
+        "total" : 1,
+        "passed" : 1,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 0,
+        "broken" : 0
+      },
+      "testCases" : [ {
+        "uid" : "289f38597365fb3d",
+        "name" : "test_volsavesanpshotandview",
+        "title" : "Run Payroll Log BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565112844796,
+          "stop" : 1565113041725,
+          "duration" : 196929
+        },
+        "severity" : "NORMAL",
+        "status" : "PASSED"
+      } ]
+    }, {
+      "uid" : "8e7dd7af8bc6b092",
+      "title" : "Volunteering Application BI",
+      "statistic" : {
+        "total" : 1,
+        "passed" : 0,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 0,
+        "broken" : 1
+      },
+      "testCases" : [ {
+        "uid" : "646b20b3525f035e",
+        "name" : "test_volsavesanpshotandview",
+        "title" : "Run Volunteering Application BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565113070599,
+          "stop" : 1565113078688,
+          "duration" : 8089
+        },
+        "severity" : "NORMAL",
+        "status" : "BROKEN"
+      } ]
+    }, {
+      "uid" : "bff123eff21b32ae",
+      "title" : "Volunteering Feedback All BI",
+      "statistic" : {
+        "total" : 1,
+        "passed" : 0,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 0,
+        "broken" : 1
+      },
+      "testCases" : [ {
+        "uid" : "42516a106b57eb20",
+        "name" : "test_volsavesanpshotandview",
+        "title" : "Run Volunteering Feedback All BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565118395013,
+          "stop" : 1565143355232,
+          "duration" : 24960219
+        },
+        "severity" : "NORMAL",
+        "status" : "BROKEN"
+      } ]
+    }, {
+      "uid" : "b8c9f167b69a732f",
+      "title" : "Volunteering Feedback BI",
+      "statistic" : {
+        "total" : 1,
+        "passed" : 1,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 0,
+        "broken" : 0
+      },
+      "testCases" : [ {
+        "uid" : "3457aaaf7402c1e8",
+        "name" : "test_volsavesanpshotandview",
+        "title" : "Run Volunteering Feedback BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565150179532,
+          "stop" : 1565152937336,
+          "duration" : 2757804
+        },
+        "severity" : "NORMAL",
+        "status" : "PASSED"
+      } ]
+    }, {
+      "uid" : "5b4e2ff53c3aa79e",
+      "title" : "Volunteering Feedback BI Report And Validate Data Based on Optional Filter",
+      "statistic" : {
+        "total" : 1,
+        "passed" : 0,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 1,
+        "broken" : 0
+      },
+      "testCases" : [ {
+        "uid" : "8fd32fb96363ff91",
+        "name" : "test_volFeedBackBIDataValidation",
+        "title" : "Run Volunteering Feedback BI Report And Validate Data Based on Optional Filter",
+        "time" : {
+          "start" : 1565152963882,
+          "stop" : 1565153029885,
+          "duration" : 66003
+        },
+        "severity" : "NORMAL",
+        "status" : "FAILED"
+      } ]
+    }, {
+      "uid" : "c80a2fb774857ab3",
+      "title" : "Volunteering Search BI",
+      "statistic" : {
+        "total" : 1,
+        "passed" : 1,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 0,
+        "broken" : 0
+      },
+      "testCases" : [ {
+        "uid" : "4553ce822fb5669c",
+        "name" : "test_volsavesanpshotandview",
+        "title" : "Run Volunteering Search BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565153049957,
+          "stop" : 1565153239652,
+          "duration" : 189695
+        },
+        "severity" : "NORMAL",
+        "status" : "PASSED"
+      } ]
+    }, {
+      "uid" : "74ff700d83539998",
+      "title" : "Volunteering Skill BI",
+      "statistic" : {
+        "total" : 1,
+        "passed" : 1,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 0,
+        "broken" : 0
+      },
+      "testCases" : [ {
+        "uid" : "1a610f57a80b0645",
+        "name" : "test_volsavesanpshot",
+        "title" : "Run Volunteering Skill BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565153264065,
+          "stop" : 1565153392638,
+          "duration" : 128573
+        },
+        "severity" : "NORMAL",
+        "status" : "PASSED"
+      } ]
+    }, {
+      "uid" : "6332dca68cd05f0",
+      "title" : "Volunteering Skill Verify Data View",
+      "statistic" : {
+        "total" : 1,
+        "passed" : 1,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 0,
+        "broken" : 0
+      },
+      "testCases" : [ {
+        "uid" : "4fdbe84411d603d",
+        "name" : "test_volsaveview",
+        "title" : "Run Volunteering Skill BI Report and Verify Data View with optional filter",
+        "time" : {
+          "start" : 1565153411094,
+          "stop" : 1565153530106,
+          "duration" : 119012
+        },
+        "severity" : "NORMAL",
+        "status" : "PASSED"
+      } ]
+    }, {
+      "uid" : "10413ce9fe6a41d8",
+      "title" : "Charity BI",
+      "statistic" : {
+        "total" : 1,
+        "passed" : 1,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 0,
+        "broken" : 0
+      },
+      "testCases" : [ {
+        "uid" : "fe13aaaf1a6cd94",
+        "name" : "test_volsavesanpshotandview",
+        "title" : "Run Charity BI Report and Save, publish & View snapshot",
+        "time" : {
+          "start" : 1565153550201,
+          "stop" : 1565153738697,
+          "duration" : 188496
+        },
+        "severity" : "NORMAL",
+        "status" : "PASSED"
+      } ]
+    } ]
+  } ]
+}

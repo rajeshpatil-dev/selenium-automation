@@ -1,0 +1,69 @@
+{
+  "hash" : "e7105c43ada45c9f6e0006854ef1a1d95249231d",
+  "plugins" : {
+    "total" : {
+      "statistic" : {
+        "total" : 9,
+        "passed" : 6,
+        "pending" : 0,
+        "canceled" : 0,
+        "failed" : 1,
+        "broken" : 2
+      },
+      "time" : {
+        "start" : 1565095590214,
+        "stop" : 1565109647385,
+        "duration" : 14057171
+      }
+    },
+    "defects" : {
+      "totalCount" : 3,
+      "items" : [ {
+        "count" : 1,
+        "uid" : "abbc397c48055b02",
+        "message" : "AssertionError: The following asserts failed:\n\tNot able to select option",
+        "status" : "FAILED"
+      }, {
+        "count" : 1,
+        "uid" : "cb7d45608c34d5ea",
+        "message" : "WebDriverException: disconnected: not connected to DevTools\n  (Session info: chrome=76.0.3809.87)\nBuild info: version: '3.4.0', revision: 'unknown', time: 'unknown'\nSystem info: host: 'laptop-rajeshpatil.local', ip: '192.168.1.116', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.14.5', java.version: '1.8.0_131'\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCapabilities [{networkConnectionEnabled=false, chrome={chromedriverVersion=76.0.3809.68 (420c9498db8ce8fcd190a954d51297672c1515d5-refs/branch-heads/3809@{#864}), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.com.google.Chrome.Od0HAd}, timeouts={implicit=0.0, pageLoad=300000.0, script=30000.0}, pageLoadStrategy=normal, unhandledPromptBehavior=dismiss and notify, strictFileInteractability=false, platform=ANY, proxy=Proxy(), goog:chromeOptions={debuggerAddress=localhost:49832}, acceptInsecureCerts=false, browserVersion=76.0.3809.87, browserName=chrome, javascriptEnabled=true, platformName=mac os x, setWindowRect=true}]\nSession ID: 367f83bacb2d47c9dbc8cb867aba5557\n*** Element info: {Using=xpath, value=//../../td[1]/div//img}",
+        "status" : "BROKEN"
+      }, {
+        "count" : 1,
+        "uid" : "92d43f6fed1defc4",
+        "message" : "NoSuchElementException: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"#bs-example-navbar-collapse-2 div:nth-of-type(1) ul.nav.navbar-nav.navigation li:nth-of-type(1) a\"}\n  (Session info: chrome=76.0.3809.87)\nFor documentation on this error, please visit: http://seleniumhq.org/exceptions/no_such_element.html\nBuild info: version: '3.4.0', revision: 'unknown', time: 'unknown'\nSystem info: host: 'laptop-rajeshpatil.local', ip: '192.168.1.116', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.14.5', java.version: '1.8.0_131'\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCapabilities [{networkConnectionEnabled=false, chrome={chromedriverVersion=76.0.3809.68 (420c9498db8ce8fcd190a954d51297672c1515d5-refs/branch-heads/3809@{#864}), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.com.google.Chrome.OHN8aQ}, timeouts={implicit=0.0, pageLoad=300000.0, script=30000.0}, pageLoadStrategy=normal, unhandledPromptBehavior=dismiss and notify, strictFileInteractability=false, platform=ANY, proxy=Proxy(), goog:chromeOptions={debuggerAddress=localhost:50328}, acceptInsecureCerts=false, browserVersion=76.0.3809.87, browserName=chrome, javascriptEnabled=true, platformName=mac os x, setWindowRect=true}]\nSession ID: ca07f43592b29cd7cbf00838ad0e4820\n*** Element info: {Using=css selector, value=#bs-example-navbar-collapse-2 div:nth-of-type(1) ul.nav.navbar-nav.navigation li:nth-of-type(1) a}",
+        "status" : "BROKEN"
+      } ]
+    },
+    "xunit" : {
+      "totalCount" : 1,
+      "items" : [ {
+        "uid" : "b843df63990863e1",
+        "title" : "BI and CX Bulk Upload test cases Run : Britishgas Test [property_file=Properties_File3]",
+        "statistic" : {
+          "total" : 9,
+          "passed" : 6,
+          "pending" : 0,
+          "canceled" : 0,
+          "failed" : 1,
+          "broken" : 2
+        }
+      } ]
+    },
+    "behaviors" : {
+      "totalCount" : 1,
+      "items" : [ {
+        "title" : "BI Reports",
+        "statistic" : {
+          "total" : 9,
+          "passed" : 6,
+          "pending" : 0,
+          "canceled" : 0,
+          "failed" : 1,
+          "broken" : 2
+        }
+      } ]
+    },
+    "environment" : [ ]
+  }
+}

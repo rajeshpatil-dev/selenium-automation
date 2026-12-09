@@ -1,0 +1,20 @@
+[DEBUG] 2017-03-03 12:22:53,971 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor
+[INFO] 2017-03-03 12:22:56,794 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[INFO] 2017-03-03 12:22:59,322 com.givingforce.automation.pages.LoginPage addDetails(54) On Login Page
+[DEBUG] 2017-03-03 12:22:59,324 com.givingforce.automation.pages.HomePage <init>(18) in HomePage constructor
+[INFO] 2017-03-03 12:23:00,689 com.givingforce.automation.pages.VoOverviewPage <init>(12) On Voluntering Master Page
+[INFO] 2017-03-03 12:23:02,932 com.givingforce.automation.pages.VoCreateOpportunityPage gotoReservedOpportinity(31) On CreateOpportunity_Page_Constructor
+[INFO] 2017-03-03 12:23:04,155 com.givingforce.automation.pages.VoCreateReservedOpportunityPage gotoVoReservedOpprtunityPage(26) CreateReservedOpportuityPage Constructor
+[INFO] 2017-03-03 12:23:05,979 com.givingforce.automation.pages.VoReservedIndOpportunityPage gotoIndividualOprtunity(24) ReservedIndOpprutinty Page Constructor
+[ERROR] 2017-03-03 12:23:20,971 com.givingforce.automation.pages.VoIndividualOpprtunity tagselect(197) org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":".//*[@id='coding_1_chzn']/ul/li/input"}
+  (Session info: chrome=56.0.2924.87)
+  (Driver info: chromedriver=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9),platform=Mac OS X 10.12.3 x86_64) (WARNING: The server did not provide any stacktrace information)
+Command duration or timeout: 10.06 seconds
+For documentation on this error, please visit: http://seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.0.1', revision: '1969d75', time: '2016-10-18 09:49:13 -0700'
+System info: host: 'Rajeshs-MacBook.local', ip: '10.0.0.16', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.12.3', java.version: '1.8.0_121'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{applicationCacheEnabled=false, rotatable=false, mobileEmulationEnabled=false, networkConnectionEnabled=false, chrome={chromedriverVersion=2.27.440174 (e97a722caafc2d3a8b807ee115bfb307f7d2cfd9), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.org.chromium.Chromium.KloMfi}, takesHeapSnapshot=true, pageLoadStrategy=normal, databaseEnabled=false, handlesAlerts=true, hasTouchScreen=false, version=56.0.2924.87, platform=MAC, browserConnectionEnabled=false, nativeEvents=true, acceptSslCerts=true, locationContextEnabled=true, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, cssSelectorsEnabled=true, unexpectedAlertBehaviour=}]
+Session ID: 1520cf032b639e33c4dd70289dd69bfb
+*** Element info: {Using=xpath, value=.//*[@id='coding_1_chzn']/ul/li/input}
+[DEBUG] 2017-03-03 12:23:33,843 com.givingforce.automation.pages.LoginPage <init>(18) in login constructor

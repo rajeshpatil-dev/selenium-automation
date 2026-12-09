@@ -1,0 +1,118 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Automation validation test cases Run" verbose="1">
+	 <test name="Bigco Test " preserve-order="true">
+	 <parameter name="property_file" value="Properties_File1"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="Bigco" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+
+			<class name="com.givingforce.automation.vol.TestReservedIndividual" /> 
+			<class name="com.givingforce.automation.vol.TestReservedTeam" /> 
+			<class name="com.givingforce.automation.vol.TestRecordedIndividual"/>	
+			<class name="com.givingforce.automation.vol.TestRecordedTeam"/>			
+	</classes>
+	</test>
+ 	 <test name="Barclays Test " preserve-order="true">
+	 <parameter name="property_file" value="Properties_File2"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="Barclays" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			<class name="com.givingforce.automation.vol.TestReservedIndividual" /> 
+			<class name="com.givingforce.automation.vol.TestReservedTeam" /> 
+			<class name="com.givingforce.automation.vol.TestRecordedIndividual"/>	
+			<class name="com.givingforce.automation.vol.TestRecordedTeam"/>	
+	</classes>
+	</test>
+	<test name="Britishgas Test " preserve-order="true">
+	 <parameter name="property_file" value="Properties_File3"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="BritishGas" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			<class name="com.givingforce.automation.vol.TestReservedIndividual" /> 
+			<class name="com.givingforce.automation.vol.TestReservedTeam" /> 
+			<class name="com.givingforce.automation.vol.TestRecordedIndividual"/>	
+			<class name="com.givingforce.automation.vol.TestRecordedTeam"/>	
+	</classes>
+	</test>
+		<test name="HSBC Test " preserve-order="true">
+	 <parameter name="property_file" value="Properties_File4"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="HSBC" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			<class name="com.givingforce.automation.vol.TestReservedIndividual" /> 
+			<class name="com.givingforce.automation.vol.TestReservedTeam" /> 
+			<class name="com.givingforce.automation.vol.TestRecordedIndividual"/>	
+			<class name="com.givingforce.automation.vol.TestRecordedTeam"/>	
+	</classes>
+	</test>
+		<test name="ELC Test " preserve-order="true">
+	 <parameter name="property_file" value="Properties_File5"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="ELC" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			<class name="com.givingforce.automation.vol.TestReservedIndividual" /> 
+			<class name="com.givingforce.automation.vol.TestReservedTeam" /> 
+			<class name="com.givingforce.automation.vol.TestRecordedIndividual"/>	
+			<class name="com.givingforce.automation.vol.TestRecordedTeam"/>	
+	</classes>
+	</test>
+		<test name="YBS Test " preserve-order="true">
+	 <parameter name="property_file" value="Properties_File6"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="YBS" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			
+			<class name="com.givingforce.automation.vol.TestReservedIndividual" /> 
+			<class name="com.givingforce.automation.vol.TestReservedTeam" /> 
+			<class name="com.givingforce.automation.vol.TestRecordedIndividual"/>	
+			<class name="com.givingforce.automation.vol.TestRecordedTeam"/>	
+	</classes>
+	</test>  
+			<test name="GUCCI Test " preserve-order="true">
+	 <parameter name="property_file" value="Properties_File7"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="GUCCI" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			
+			<class name="com.givingforce.automation.vol.TestReservedIndividual" /> 
+			<class name="com.givingforce.automation.vol.TestReservedTeam" /> 
+			<class name="com.givingforce.automation.vol.TestRecordedIndividual"/>	
+			<class name="com.givingforce.automation.vol.TestRecordedTeam"/>	
+	</classes>
+	</test>  
+</suite> 

@@ -1,0 +1,99 @@
+<html>
+<head>
+<title>TestNG:  Bigco Test </title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Bigco Test </h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>4/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Jul 26 15:49:45 IST 2019</td>
+</tr>
+<tr><td>Total time:</td><td>3596 seconds (3596811 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td>VG1112 logout login </td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.givingforce.automation.vol.TestOpenTeam.test_joinWaitListOpenTeamOpp()'><b>test_joinWaitListOpenTeamOpp</b><br>Test class: com.givingforce.automation.vol.TestOpenTeam<br>Parameters: {TeamMember2=Kapil Aundhkar, SendMsg=Message sent successfully, TeamMember1=Krishna Kumar, TeamMember4=Trupti Gaikwad, TeamMember3=Mahesh More, TeamMember1UserName=krishnak, ECI_Contact_Email=a@gmail.com, Admin-Pass=sadmin, searchwithDesc=opp desc, TeamMember3UserName=maheshm, Search_Within_Title_Desc=Title and description, Rule_Description1=Rule_Description_1_, Rule_Description2=Rule_Description_2_, Town=Pune, Training Detail=training Detail, ValidStartTime1=10:45, Favorite_Action_Set=set, isspecifyTimeOfday=Y, grantDetails=details1, Estimated_Min=2, isOppMoreThanOneDay=Y, Street_Name=Senapati Bapat Road, displayBadge=N, ValidateEmail1=@gmail.com, Locality=Gokhale Nagar, ValidateStartDate1=sdfsdfsdfsd, Rule2=Rule_2_, Flag=C, Postcode=411016, Charity_Name=Mudlarks Community Garden, Rule1=Rule_1_, Estimated_Work_Hrs=1, Start_Time=9:00, State=Maharashtra, Country=India, Personal_Work_Min=4, Opp_Title=Open Team, TimeOfday=Morning, Description=Team Description, Hashtag_Action=Apply Hashtag, Estimated_Hours=1, Team_Size=3, TeamMember2UserName=kapila, appCancleMsg=Application(s) canceled successfully. Selected: 1, Canceled: 1, Uncanceled: 0, grantAmount=10, Admin-User=sadmin, ECI_Contact_rel=abc, NotyMsg=Opportunity has been copied successfully. Redirecting to edit opportunity page..., Hashtag_Noty_Message=Hashtag Updated, New_Description=description1111111111111, End_Time=10:45, Team_Member=Kapil Aundhkar, Suggested_Charity=New Suggested Charity, HashTagAction=Duplicate, ValidEndTime1=8.00, featureOPP=Y, ECI_Contact_Name=aaaaaaa, MessageAllAction=Message all, C_Mail=ashwinighuge@gmail.com, Hashtag=Coaching, Search_Within_Start_Date=Start date, Personal_Work_Hrs=3, LoggedInUserName=dhruvam, Favorite_Action_Unset=unset, searchwithOpp=Opportunity, Admin_Note=Note, MinTeamSize=1, Search_Within_Opp_Desc=Opportunity description, Search_Within_Applyby_Date=Apply by date, Search_Within_End_Date=End date, maxApplicant=2, Estimated_Work_Min=2, Search_Within_Opp_Title=Opportunity title, Contact=ashwinighuge, MaxTeamSize=3, Search_Within_Charity_Name=Charity name, is_anonymous=Y, IsAnonymous=Y, C_Number=7030487131, ValidateTeamSize=-2, Location=virtual}</td>
+<td></td>
+<td>510</td>
+<td>com.givingforce.automation.vol.TestOpenTeam@4fb64a52</td></tr>
+<tr>
+<td title='com.givingforce.automation.vol.TestOpenTeam.test_joinWaitListOpenTeamOpp()'><b>test_joinWaitListOpenTeamOpp</b><br>Test class: com.givingforce.automation.vol.TestOpenTeam<br>Parameters: {TeamMember2=Krishna Kumar, SendMsg=Message sent successfully, TeamMember1=Kapil Aundhkar, TeamMember4=Trupti Gaikwad, TeamMember3=Mahesh More, TeamMember1UserName=kapila, ECI_Contact_Email=a@gmail.com, Admin-Pass=sadmin, searchwithDesc=opp desc, TeamMember3UserName=maheshm, Search_Within_Title_Desc=Title and description, Rule_Description1=Rule_Description_1_, Rule_Description2=Rule_Description_2_, Town=Pune, Training Detail=training Detail, ValidStartTime1=11:00, Favorite_Action_Set=set, isspecifyTimeOfday=Y, grantDetails=details2, Estimated_Min=2, isOppMoreThanOneDay=N, Street_Name=Senapati Bapat Road, displayBadge=Y, ValidateEmail1=ashwini.com, Locality=Gokhale Nagar, ValidateStartDate1=20-May2019, Rule2=Rule_2_, Flag=C, Postcode=411016, Charity_Name=My Giving Account, Rule1=Rule_1_, Estimated_Work_Hrs=2, Start_Time=10:00, State=Maharashtra, Country=India, Personal_Work_Min=20, Opp_Title=Open Team, TimeOfday=Afternoon, Description=Team Description, Hashtag_Action=Apply Hashtag, Estimated_Hours=2, Team_Size=2, TeamMember2UserName=krishnak, appCancleMsg=Application(s) canceled successfully. Selected: 1, Canceled: 1, Uncanceled: 0, grantAmount=20, Admin-User=sadmin, ECI_Contact_rel=aaaaa, NotyMsg=Opportunity has been copied successfully. Redirecting to edit opportunity page..., Hashtag_Noty_Message=Hashtag Updated, New_Description=description1111111111111, End_Time=11:00, Team_Member=Kapil Aundhkar, Suggested_Charity=New Suggested Charity, HashTagAction=Duplicate, ValidEndTime1=9:00, featureOPP=N, ECI_Contact_Name=ashwini, MessageAllAction=Message all, C_Mail=ashwinighuge@gmail.com, Hashtag=Coaching, Search_Within_Start_Date=Start date, Personal_Work_Hrs=2, LoggedInUserName=dhruvam, Favorite_Action_Unset=unset, searchwithOpp=Opportunity, Admin_Note=Note, MinTeamSize=2, Search_Within_Opp_Desc=Opportunity description, Search_Within_Applyby_Date=Apply by date, Search_Within_End_Date=End date, maxApplicant=3, Estimated_Work_Min=1, Search_Within_Opp_Title=Opportunity title, Contact=ashwinighuge, MaxTeamSize=5, Search_Within_Charity_Name=Charity name, is_anonymous=Y, IsAnonymous=N, C_Number=7030487131, ValidateTeamSize=sdf, Location=physical}</td>
+<td></td>
+<td>455</td>
+<td>com.givingforce.automation.vol.TestOpenTeam@4fb64a52</td></tr>
+<tr>
+<td title='com.givingforce.automation.vol.TestOpenTeam.test_joinWaitListOpenTeamOpp()'><b>test_joinWaitListOpenTeamOpp</b><br>Test class: com.givingforce.automation.vol.TestOpenTeam<br>Parameters: {TeamMember2=Kapil Aundhkar, SendMsg=Message sent successfully, TeamMember1=Mahesh More, TeamMember4=Trupti Gaikwad, TeamMember3=Krishna Kumar, TeamMember1UserName=maheshm, ECI_Contact_Email=a@gmail.com, Admin-Pass=sadmin, searchwithDesc=opp desc, TeamMember3UserName=krishnak, Search_Within_Title_Desc=Title and description, Rule_Description1=Rule_Description_1_, Rule_Description2=Rule_Description_2_, Town=Pune, Training Detail=training Detail, ValidStartTime1=12:00, Favorite_Action_Set=set, isspecifyTimeOfday=Y, grantDetails=details3, Estimated_Min=2, isOppMoreThanOneDay=Y, Street_Name=Senapati Bapat Road, displayBadge=N, ValidateEmail1=1111@com, Locality=Gokhale Nagar, ValidateStartDate1=May-20-2019, Rule2=Rule_2_, Flag=C, Postcode=411016, Charity_Name=Mudlarks Community Garden, Rule1=Rule_1_, Estimated_Work_Hrs=1, Start_Time=11:00, State=Maharashtra, Country=India, Personal_Work_Min=45, Opp_Title=Open Team, TimeOfday=Evening, Description=Team Description, Hashtag_Action=Apply Hashtag, Estimated_Hours=1, Team_Size=3, TeamMember2UserName=kapila, appCancleMsg=Application(s) canceled successfully. Selected: 1, Canceled: 1, Uncanceled: 0, grantAmount=30, Admin-User=sadmin, ECI_Contact_rel=aaaaa, NotyMsg=Opportunity has been copied successfully. Redirecting to edit opportunity page..., Hashtag_Noty_Message=Hashtag Updated, New_Description=description1111111111111, End_Time=12:00, Team_Member=Kapil Aundhkar, Suggested_Charity=New Suggested Charity, HashTagAction=Duplicate, ValidEndTime1=10:00, featureOPP=Y, ECI_Contact_Name=aaaaaaa, MessageAllAction=Message all, C_Mail=ashwinighuge@gmail.com, Hashtag=Coaching, Search_Within_Start_Date=Start date, Personal_Work_Hrs=2, LoggedInUserName=dhruvam, Favorite_Action_Unset=unset, searchwithOpp=Opportunity, Admin_Note=Note, MinTeamSize=1, Search_Within_Opp_Desc=Opportunity description, Search_Within_Applyby_Date=Apply by date, Search_Within_End_Date=End date, maxApplicant=4, Estimated_Work_Min=30, Search_Within_Opp_Title=Opportunity title, Contact=ashwinighuge, MaxTeamSize=2, Search_Within_Charity_Name=Charity name, is_anonymous=Y, IsAnonymous=Y, C_Number=7030487131, ValidateTeamSize=-2, Location=virtual}</td>
+<td></td>
+<td>2078</td>
+<td>com.givingforce.automation.vol.TestOpenTeam@4fb64a52</td></tr>
+<tr>
+<td title='com.givingforce.automation.vol.TestOpenTeam.test_joinWaitListOpenTeamOpp()'><b>test_joinWaitListOpenTeamOpp</b><br>Test class: com.givingforce.automation.vol.TestOpenTeam<br>Parameters: {TeamMember2=Kapil Aundhkar, SendMsg=Message sent successfully, TeamMember1=Krishna Kumar, TeamMember4=Trupti Gaikwad, TeamMember3=Mahesh More, TeamMember1UserName=krishnak, ECI_Contact_Email=a@gmail.com, Admin-Pass=sadmin, searchwithDesc=opp desc, TeamMember3UserName=maheshm, Search_Within_Title_Desc=Title and description, Rule_Description1=Rule_Description_1_, Rule_Description2=Rule_Description_2_, Town=Pune, Training Detail=training Detail, ValidStartTime1=10:00, Favorite_Action_Set=set, isspecifyTimeOfday=Y, grantDetails=details3, Estimated_Min=3, isOppMoreThanOneDay=N, Street_Name=Senapati Bapat Road, displayBadge=N, ValidateEmail1=fsdsfd111111, Locality=Gokhale Nagar, ValidateStartDate1=2019-May-1000, Rule2=Rule_2_, Flag=C, Postcode=411016, Charity_Name=Oxford Kidney Unit Trust Fund, Rule1=Rule_1_, Estimated_Work_Hrs=2, Start_Time=9:00, State=Maharashtra, Country=India, Personal_Work_Min=32, Opp_Title=Open Team, TimeOfday=Time of day flexible, Description=Team Description, Hashtag_Action=Apply Hashtag, Estimated_Hours=1, Team_Size=2, TeamMember2UserName=kapila, appCancleMsg=Application(s) canceled successfully. Selected: 1, Canceled: 1, Uncanceled: 0, grantAmount=40, Admin-User=sadmin, ECI_Contact_rel=aaaaa, NotyMsg=Opportunity has been copied successfully. Redirecting to edit opportunity page..., Hashtag_Noty_Message=Hashtag Updated, New_Description=description1111111111111, End_Time=10:00, Team_Member=Kapil Aundhkar, Suggested_Charity=New Suggested Charity, HashTagAction=Duplicate, ValidEndTime1=11:10, featureOPP=N, ECI_Contact_Name=ashwini, MessageAllAction=Message all, C_Mail=ashwinighuge@gmail.com, Hashtag=Coaching, Search_Within_Start_Date=Start date, Personal_Work_Hrs=5, LoggedInUserName=dhruvam, Favorite_Action_Unset=unset, searchwithOpp=Opportunity, Admin_Note=Note, MinTeamSize=1, Search_Within_Opp_Desc=Opportunity description, Search_Within_Applyby_Date=Apply by date, Search_Within_End_Date=End date, maxApplicant=5, Estimated_Work_Min=20, Search_Within_Opp_Title=Opportunity title, Contact=ashwinighuge, MaxTeamSize=2, Search_Within_Charity_Name=Charity name, is_anonymous=Y, IsAnonymous=N, C_Number=7030487131, ValidateTeamSize=@11, Location=virtual}</td>
+<td></td>
+<td>477</td>
+<td>com.givingforce.automation.vol.TestOpenTeam@4fb64a52</td></tr>
+</table><p>
+</body>
+</html>

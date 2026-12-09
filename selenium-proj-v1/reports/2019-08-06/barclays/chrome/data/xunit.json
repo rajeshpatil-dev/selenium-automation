@@ -1,0 +1,247 @@
+{
+  "time" : {
+    "start" : 1565066033858,
+    "stop" : 1565072872011,
+    "duration" : 6838153
+  },
+  "testSuites" : [ {
+    "uid" : "9b94321c082d858",
+    "name" : "BI and CX Bulk Upload test cases Run : Barclays Test [property_file=Properties_File2]",
+    "title" : "BI and CX Bulk Upload test cases Run : Barclays Test [property_file=Properties_File2]",
+    "time" : {
+      "start" : 1565066033858,
+      "stop" : 1565072872011,
+      "duration" : 6838153
+    },
+    "statistic" : {
+      "total" : 20,
+      "passed" : 18,
+      "pending" : 0,
+      "canceled" : 0,
+      "failed" : 1,
+      "broken" : 1
+    },
+    "description" : null,
+    "testCases" : [ {
+      "uid" : "c8adf1ed91f45cbc",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Volunteering Search BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565066033858,
+        "stop" : 1565066236426,
+        "duration" : 202568
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "b5cc0831f14f12e0",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Volunteering Opportunity BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565066263496,
+        "stop" : 1565066464279,
+        "duration" : 200783
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "b3ec4b43e14ca99b",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Volunteering Application BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565066486797,
+        "stop" : 1565066613876,
+        "duration" : 127079
+      },
+      "severity" : "NORMAL",
+      "status" : "BROKEN"
+    }, {
+      "uid" : "d2e7cf5193f58896",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Volunteering Feedback All BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565068640007,
+        "stop" : 1565069230309,
+        "duration" : 590302
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "3953d5ecf9e65d4c",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Volunteering Feedback BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565069257572,
+        "stop" : 1565069494951,
+        "duration" : 237379
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "310431bdef221605",
+      "name" : "test_volFeedBackBIDataValidation",
+      "title" : "Run Volunteering Feedback BI Report And Validate Data Based on Optional Filter",
+      "time" : {
+        "start" : 1565069519163,
+        "stop" : 1565069592897,
+        "duration" : 73734
+      },
+      "severity" : "NORMAL",
+      "status" : "FAILED"
+    }, {
+      "uid" : "6b8ad9bd0489b4f",
+      "name" : "test_volsavesanpshot",
+      "title" : "Run Volunteering Skill BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565069615903,
+        "stop" : 1565069760259,
+        "duration" : 144356
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "82a07e45870b5d8f",
+      "name" : "test_volsaveview",
+      "title" : "Run Volunteering Skill BI Report and Verify Data View with optional filter",
+      "time" : {
+        "start" : 1565069782462,
+        "stop" : 1565069909228,
+        "duration" : 126766
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "4694501de4335174",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Charity BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565069931919,
+        "stop" : 1565070135349,
+        "duration" : 203430
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "b4481ebfa7fa7c66",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Employee BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565070163322,
+        "stop" : 1565070374565,
+        "duration" : 211243
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "547d4b4b178f5979",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run CaptureX Volunteering BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565070401607,
+        "stop" : 1565070632107,
+        "duration" : 230500
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "16bf8c45419485d5",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run CaptureX Matching BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565070666712,
+        "stop" : 1565070875651,
+        "duration" : 208939
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "8205ed93f65763d",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Matching BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565070907632,
+        "stop" : 1565071148957,
+        "duration" : 241325
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "612edea86976b9b9",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Matching Team BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565071180381,
+        "stop" : 1565071404350,
+        "duration" : 223969
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "d4632a1f1d79cfc",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Payroll Instructions BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565071437977,
+        "stop" : 1565071647729,
+        "duration" : 209752
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "a35f60fb1b303adc",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Payroll Log BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565071675628,
+        "stop" : 1565071881988,
+        "duration" : 206360
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "5adbb5194f2dc7d8",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Charity BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565071911626,
+        "stop" : 1565072142165,
+        "duration" : 230539
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "35d61e2e947bd22f",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Corporate Donation Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565072170816,
+        "stop" : 1565072409591,
+        "duration" : 238775
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "77fd0e234e66a2e2",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run EmployeeWithoutOrgLevel BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565072437257,
+        "stop" : 1565072639806,
+        "duration" : 202549
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    }, {
+      "uid" : "7efddbc63de72df",
+      "name" : "test_volsavesanpshotandview",
+      "title" : "Run Admin With OrgLevelLink BI Report and Save, publish & View snapshot",
+      "time" : {
+        "start" : 1565072668045,
+        "stop" : 1565072872011,
+        "duration" : 203966
+      },
+      "severity" : "NORMAL",
+      "status" : "PASSED"
+    } ]
+  } ]
+}

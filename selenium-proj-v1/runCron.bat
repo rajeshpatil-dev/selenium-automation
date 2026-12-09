@@ -1,0 +1,1 @@
+powershell -noexit "& ""D:\Givingforce\git-repo\qa-automation\selenium-proj-v1\cron.sh"""

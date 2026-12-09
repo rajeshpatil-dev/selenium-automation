@@ -1,0 +1,35 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 10, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 41,214.684 s <<< FAILURE! - in TestSuite
+test_volsavesanpshotandview(com.givingforce.automation.bi.TestAdminRunVolAppBI)  Time elapsed: 13.089 s  <<< FAILURE!
+org.openqa.selenium.WebDriverException: 
+disconnected: unable to send message to renderer
+  (Session info: chrome=76.0.3809.87)
+Build info: version: '3.4.0', revision: 'unknown', time: 'unknown'
+System info: host: 'laptop-rajeshpatil.local', ip: '192.168.0.102', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.14.5', java.version: '1.8.0_131'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{networkConnectionEnabled=false, chrome={chromedriverVersion=76.0.3809.68 (420c9498db8ce8fcd190a954d51297672c1515d5-refs/branch-heads/3809@{#864}), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.com.google.Chrome.h3tanM}, timeouts={implicit=0.0, pageLoad=300000.0, script=30000.0}, pageLoadStrategy=normal, unhandledPromptBehavior=dismiss and notify, strictFileInteractability=false, platform=ANY, proxy=Proxy(), goog:chromeOptions={debuggerAddress=localhost:53481}, acceptInsecureCerts=false, browserVersion=76.0.3809.87, browserName=chrome, javascriptEnabled=true, platformName=mac os x, setWindowRect=true}]
+Session ID: a0523fca0971025efbd9e6d79f237986
+*** Element info: {Using=css selector, value=.alert-danger}
+	at com.givingforce.automation.bi.TestAdminRunVolAppBI.test_volsavesanpshotandview(TestAdminRunVolAppBI.java:113)
+
+test_volsavesanpshotandview(com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI)  Time elapsed: 30,260.322 s  <<< FAILURE!
+org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"css selector","selector":"#bs-example-navbar-collapse-2 div:nth-of-type(1) ul.nav.navbar-nav.navigation li:nth-of-type(1) a"}
+  (Session info: chrome=76.0.3809.87)
+For documentation on this error, please visit: http://seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.4.0', revision: 'unknown', time: 'unknown'
+System info: host: 'laptop-rajeshpatil.local', ip: '192.168.0.102', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.14.5', java.version: '1.8.0_131'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{networkConnectionEnabled=false, chrome={chromedriverVersion=76.0.3809.68 (420c9498db8ce8fcd190a954d51297672c1515d5-refs/branch-heads/3809@{#864}), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.com.google.Chrome.BljHZW}, timeouts={implicit=0.0, pageLoad=300000.0, script=30000.0}, pageLoadStrategy=normal, unhandledPromptBehavior=dismiss and notify, strictFileInteractability=false, platform=ANY, proxy=Proxy(), goog:chromeOptions={debuggerAddress=localhost:53535}, acceptInsecureCerts=false, browserVersion=76.0.3809.87, browserName=chrome, javascriptEnabled=true, platformName=mac os x, setWindowRect=true}]
+Session ID: f0075faff8486b97bc366dfa53faa0da
+*** Element info: {Using=css selector, value=#bs-example-navbar-collapse-2 div:nth-of-type(1) ul.nav.navbar-nav.navigation li:nth-of-type(1) a}
+	at com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI.test_volsavesanpshotandview(TestAdminRunVolFeedabackAllBI.java:118)
+
+test_volFeedBackBIDataValidation(com.givingforce.automation.bi.TestAdminRunVolFeedabackBI)  Time elapsed: 71.012 s  <<< FAILURE!
+java.lang.AssertionError: 
+The following asserts failed:
+	Not able to select option
+	at com.givingforce.automation.bi.TestAdminRunVolFeedabackBI.test_volFeedBackBIDataValidation(TestAdminRunVolFeedabackBI.java:177)
+

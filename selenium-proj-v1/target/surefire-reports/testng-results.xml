@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="3" total="10" passed="7">
+  <reporter-output>
+  </reporter-output>
+  <suite name="BI" duration-ms="41169062" started-at="2019-08-06T17:29:30Z" finished-at="2019-08-07T04:55:39Z">
+    <groups>
+      <group name="RBS">
+        <method signature="TestAdminRunCharityBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunCharityBI@56110fb0]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunCharityBI"/>
+        <method signature="TestAdminRunVolAppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolAppBI@17533e33]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolAppBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volFeedBackBIDataValidation()[pri:3, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volFeedBackBIDataValidation" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolOppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolOppBI@78744eb2]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolOppBI"/>
+        <method signature="TestAdminRunVolSearchBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSearchBI@3c4fae08]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolSearchBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsavesanpshot()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsavesanpshot" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsaveview()[pri:2, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsaveview" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+      </group> <!-- RBS -->
+      <group name="Barclays">
+        <method signature="TestAdminRunCharityBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunCharityBI@56110fb0]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunCharityBI"/>
+        <method signature="TestAdminRunPayrollLogBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunPayrollLogBI@13adb109]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunPayrollLogBI"/>
+        <method signature="TestAdminRunVolAppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolAppBI@17533e33]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolAppBI"/>
+        <method signature="TestAdminRunVolFeedabackAllBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI@4384f24a]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volFeedBackBIDataValidation()[pri:3, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volFeedBackBIDataValidation" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolOppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolOppBI@78744eb2]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolOppBI"/>
+        <method signature="TestAdminRunVolSearchBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSearchBI@3c4fae08]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolSearchBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsavesanpshot()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsavesanpshot" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsaveview()[pri:2, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsaveview" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+      </group> <!-- Barclays -->
+      <group name="GUCCI">
+        <method signature="TestAdminRunCharityBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunCharityBI@56110fb0]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunCharityBI"/>
+        <method signature="TestAdminRunVolAppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolAppBI@17533e33]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolAppBI"/>
+        <method signature="TestAdminRunVolFeedabackAllBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI@4384f24a]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volFeedBackBIDataValidation()[pri:3, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volFeedBackBIDataValidation" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolOppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolOppBI@78744eb2]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolOppBI"/>
+        <method signature="TestAdminRunVolSearchBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSearchBI@3c4fae08]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolSearchBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsavesanpshot()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsavesanpshot" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsaveview()[pri:2, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsaveview" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+      </group> <!-- GUCCI -->
+      <group name="YBS">
+        <method signature="TestAdminRunPayrollLogBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunPayrollLogBI@13adb109]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunPayrollLogBI"/>
+        <method signature="TestAdminRunVolAppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolAppBI@17533e33]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolAppBI"/>
+        <method signature="TestAdminRunVolFeedabackAllBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI@4384f24a]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volFeedBackBIDataValidation()[pri:3, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volFeedBackBIDataValidation" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolOppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolOppBI@78744eb2]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolOppBI"/>
+        <method signature="TestAdminRunVolSearchBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSearchBI@3c4fae08]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolSearchBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsavesanpshot()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsavesanpshot" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsaveview()[pri:2, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsaveview" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+      </group> <!-- YBS -->
+      <group name="HSBC">
+        <method signature="TestAdminRunCharityBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunCharityBI@56110fb0]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunCharityBI"/>
+        <method signature="TestAdminRunVolAppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolAppBI@17533e33]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolAppBI"/>
+        <method signature="TestAdminRunVolFeedabackAllBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI@4384f24a]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volFeedBackBIDataValidation()[pri:3, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volFeedBackBIDataValidation" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolOppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolOppBI@78744eb2]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolOppBI"/>
+        <method signature="TestAdminRunVolSearchBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSearchBI@3c4fae08]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolSearchBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsavesanpshot()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsavesanpshot" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsaveview()[pri:2, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsaveview" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+      </group> <!-- HSBC -->
+      <group name="ELC">
+        <method signature="TestAdminRunCharityBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunCharityBI@56110fb0]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunCharityBI"/>
+        <method signature="TestAdminRunPayrollLogBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunPayrollLogBI@13adb109]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunPayrollLogBI"/>
+        <method signature="TestAdminRunVolAppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolAppBI@17533e33]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolAppBI"/>
+        <method signature="TestAdminRunVolFeedabackAllBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI@4384f24a]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volFeedBackBIDataValidation()[pri:3, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volFeedBackBIDataValidation" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolOppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolOppBI@78744eb2]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolOppBI"/>
+        <method signature="TestAdminRunVolSearchBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSearchBI@3c4fae08]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolSearchBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsavesanpshot()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsavesanpshot" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsaveview()[pri:2, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsaveview" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+      </group> <!-- ELC -->
+      <group name="Britishgas">
+        <method signature="TestAdminRunCharityBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunCharityBI@56110fb0]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunCharityBI"/>
+        <method signature="TestAdminRunVolAppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolAppBI@17533e33]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolAppBI"/>
+        <method signature="TestAdminRunVolFeedabackAllBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI@4384f24a]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volFeedBackBIDataValidation()[pri:3, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volFeedBackBIDataValidation" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolFeedabackBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI"/>
+        <method signature="TestAdminRunVolOppBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolOppBI@78744eb2]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolOppBI"/>
+        <method signature="TestAdminRunVolSearchBI.test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSearchBI@3c4fae08]" name="test_volsavesanpshotandview" class="com.givingforce.automation.bi.TestAdminRunVolSearchBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsavesanpshot()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsavesanpshot" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+        <method signature="TestAdminRunVolSkillsBI.test_volsaveview()[pri:2, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsaveview" class="com.givingforce.automation.bi.TestAdminRunVolSkillsBI"/>
+      </group> <!-- Britishgas -->
+    </groups>
+    <test name="ELC Test" duration-ms="41169062" started-at="2019-08-06T17:29:30Z" finished-at="2019-08-07T04:55:39Z">
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSearchBI">
+        <test-method status="PASS" signature="updateDbProperties(java.lang.String)[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolSearchBI@3c4fae08]" name="updateDbProperties" is-config="true" duration-ms="2803" started-at="2019-08-07T10:13:50Z" finished-at="2019-08-07T10:13:52Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Properties_File5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateDbProperties -->
+        <test-method status="PASS" signature="test_Login()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolSearchBI@3c4fae08]" name="test_Login" is-config="true" duration-ms="12128" started-at="2019-08-07T10:13:52Z" finished-at="2019-08-07T10:14:04Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_Login -->
+        <test-method status="PASS" signature="test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSearchBI@3c4fae08]" name="test_volsavesanpshotandview" duration-ms="194698" started-at="2019-08-07T10:14:04Z" finished-at="2019-08-07T10:17:19Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_volsavesanpshotandview -->
+        <test-method status="PASS" signature="closeDriver()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolSearchBI@3c4fae08]" name="closeDriver" is-config="true" duration-ms="140" started-at="2019-08-07T10:17:19Z" finished-at="2019-08-07T10:17:19Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolSearchBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI">
+        <test-method status="PASS" signature="updateDbProperties(java.lang.String)[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI@4384f24a]" name="updateDbProperties" is-config="true" duration-ms="2763" started-at="2019-08-06T23:07:58Z" finished-at="2019-08-06T23:08:01Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Properties_File5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateDbProperties -->
+        <test-method status="PASS" signature="test_Login()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI@4384f24a]" name="test_Login" is-config="true" duration-ms="13255" started-at="2019-08-06T23:08:01Z" finished-at="2019-08-06T23:08:14Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_Login -->
+        <test-method status="FAIL" signature="test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI@4384f24a]" name="test_volsavesanpshotandview" duration-ms="30260274" started-at="2019-08-06T23:08:14Z" finished-at="2019-08-07T07:32:35Z">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"css selector","selector":"#bs-example-navbar-collapse-2 div:nth-of-type(1) ul.nav.navbar-nav.navigation li:nth-of-type(1) a"}
+  (Session info: chrome=76.0.3809.87)
+For documentation on this error, please visit: http://seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.4.0', revision: 'unknown', time: 'unknown'
+System info: host: 'laptop-rajeshpatil.local', ip: '192.168.0.102', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.14.5', java.version: '1.8.0_131'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{networkConnectionEnabled=false, chrome={chromedriverVersion=76.0.3809.68 (420c9498db8ce8fcd190a954d51297672c1515d5-refs/branch-heads/3809@{#864}), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.com.google.Chrome.BljHZW}, timeouts={implicit=0.0, pageLoad=300000.0, script=30000.0}, pageLoadStrategy=normal, unhandledPromptBehavior=dismiss and notify, strictFileInteractability=false, platform=ANY, proxy=Proxy(), goog:chromeOptions={debuggerAddress=localhost:53535}, acceptInsecureCerts=false, browserVersion=76.0.3809.87, browserName=chrome, javascriptEnabled=true, platformName=mac os x, setWindowRect=true}]
+Session ID: f0075faff8486b97bc366dfa53faa0da
+*** Element info: {Using=css selector, value=#bs-example-navbar-collapse-2 div:nth-of-type(1) ul.nav.navbar-nav.navigation li:nth-of-type(1) a}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#bs-example-navbar-collapse-2 div:nth-of-type(1) ul.nav.navbar-nav.navigation li:nth-of-type(1) a"}
+  (Session info: chrome=76.0.3809.87)
+For documentation on this error, please visit: http://seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.4.0', revision: 'unknown', time: 'unknown'
+System info: host: 'laptop-rajeshpatil.local', ip: '192.168.0.102', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.14.5', java.version: '1.8.0_131'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{networkConnectionEnabled=false, chrome={chromedriverVersion=76.0.3809.68 (420c9498db8ce8fcd190a954d51297672c1515d5-refs/branch-heads/3809@{#864}), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.com.google.Chrome.BljHZW}, timeouts={implicit=0.0, pageLoad=300000.0, script=30000.0}, pageLoadStrategy=normal, unhandledPromptBehavior=dismiss and notify, strictFileInteractability=false, platform=ANY, proxy=Proxy(), goog:chromeOptions={debuggerAddress=localhost:53535}, acceptInsecureCerts=false, browserVersion=76.0.3809.87, browserName=chrome, javascriptEnabled=true, platformName=mac os x, setWindowRect=true}]
+Session ID: f0075faff8486b97bc366dfa53faa0da
+*** Element info: {Using=css selector, value=#bs-example-navbar-collapse-2 div:nth-of-type(1) ul.nav.navbar-nav.navigation li:nth-of-type(1) a}
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:150)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:115)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:45)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:164)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:82)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:637)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:410)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByCssSelector(RemoteWebDriver.java:501)
+	at org.openqa.selenium.By$ByCssSelector.findElement(By.java:430)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:402)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at com.sun.proxy.$Proxy39.click(Unknown Source)
+	at com.givingforce.automation.pages.bi.BIHome.clickBusinessIntelligenceHomeLink(BIHome.java:229)
+	at com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI.test_volsavesanpshotandview(TestAdminRunVolFeedabackAllBI.java:118)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:86)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:643)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:820)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1128)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:129)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:112)
+	at org.testng.TestRunner.privateRun(TestRunner.java:782)
+	at org.testng.TestRunner.run(TestRunner.java:632)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:366)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:361)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:319)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:268)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:86)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1244)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1169)
+	at org.testng.TestNG.run(TestNG.java:1064)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray2(ReflectionUtils.java:186)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:161)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:84)
+	at org.apache.maven.plugin.surefire.InPluginVMSurefireStarter.runSuitesInProcess(InPluginVMSurefireStarter.java:87)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeProvider(AbstractSurefireMojo.java:1132)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeAfterPreconditionsChecked(AbstractSurefireMojo.java:991)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.execute(AbstractSurefireMojo.java:837)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo(DefaultBuildPluginManager.java:134)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:208)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:154)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:146)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:117)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:81)
+	at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:51)
+	at org.apache.maven.lifecycle.internal.LifecycleStarter.execute(LifecycleStarter.java:128)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:309)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:194)
+	at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:107)
+	at org.apache.maven.cli.MavenCli.execute(MavenCli.java:993)
+	at org.apache.maven.cli.MavenCli.doMain(MavenCli.java:345)
+	at org.apache.maven.cli.MavenCli.main(MavenCli.java:191)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:289)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:229)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:415)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:356)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_volsavesanpshotandview -->
+        <test-method status="PASS" signature="closeDriver()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI@4384f24a]" name="closeDriver" is-config="true" duration-ms="3205" started-at="2019-08-07T07:32:35Z" finished-at="2019-08-07T07:32:38Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolFeedabackAllBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolSkillsBI">
+        <test-method status="PASS" signature="updateDbProperties(java.lang.String)[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="updateDbProperties" is-config="true" duration-ms="2691" started-at="2019-08-07T10:17:19Z" finished-at="2019-08-07T10:17:22Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Properties_File5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateDbProperties -->
+        <test-method status="PASS" signature="test_Login()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_Login" is-config="true" duration-ms="16579" started-at="2019-08-07T10:17:22Z" finished-at="2019-08-07T10:17:39Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_Login -->
+        <test-method status="PASS" signature="test_volsavesanpshot()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsavesanpshot" duration-ms="133575" started-at="2019-08-07T10:17:39Z" finished-at="2019-08-07T10:19:52Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_volsavesanpshot -->
+        <test-method status="PASS" signature="closeDriver()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="closeDriver" is-config="true" duration-ms="532" started-at="2019-08-07T10:19:52Z" finished-at="2019-08-07T10:19:53Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+        <test-method status="PASS" signature="test_Login()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_Login" is-config="true" duration-ms="12919" started-at="2019-08-07T10:19:53Z" finished-at="2019-08-07T10:20:06Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_Login -->
+        <test-method status="PASS" signature="test_volsaveview()[pri:2, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="test_volsaveview" duration-ms="124016" started-at="2019-08-07T10:20:06Z" finished-at="2019-08-07T10:22:10Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_volsaveview -->
+        <test-method status="PASS" signature="closeDriver()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolSkillsBI@3263bd14]" name="closeDriver" is-config="true" duration-ms="150" started-at="2019-08-07T10:22:10Z" finished-at="2019-08-07T10:22:10Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolSkillsBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolAppBI">
+        <test-method status="PASS" signature="updateDbProperties(java.lang.String)[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolAppBI@17533e33]" name="updateDbProperties" is-config="true" duration-ms="3285" started-at="2019-08-06T23:07:21Z" finished-at="2019-08-06T23:07:25Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Properties_File5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateDbProperties -->
+        <test-method status="PASS" signature="test_Login()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolAppBI@17533e33]" name="test_Login" is-config="true" duration-ms="20416" started-at="2019-08-06T23:07:25Z" finished-at="2019-08-06T23:07:45Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_Login -->
+        <test-method status="FAIL" signature="test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolAppBI@17533e33]" name="test_volsavesanpshotandview" duration-ms="13087" started-at="2019-08-06T23:07:45Z" finished-at="2019-08-06T23:07:58Z">
+          <exception class="org.openqa.selenium.WebDriverException">
+            <message>
+              <![CDATA[disconnected: unable to send message to renderer
+  (Session info: chrome=76.0.3809.87)
+Build info: version: '3.4.0', revision: 'unknown', time: 'unknown'
+System info: host: 'laptop-rajeshpatil.local', ip: '192.168.0.102', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.14.5', java.version: '1.8.0_131'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{networkConnectionEnabled=false, chrome={chromedriverVersion=76.0.3809.68 (420c9498db8ce8fcd190a954d51297672c1515d5-refs/branch-heads/3809@{#864}), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.com.google.Chrome.h3tanM}, timeouts={implicit=0.0, pageLoad=300000.0, script=30000.0}, pageLoadStrategy=normal, unhandledPromptBehavior=dismiss and notify, strictFileInteractability=false, platform=ANY, proxy=Proxy(), goog:chromeOptions={debuggerAddress=localhost:53481}, acceptInsecureCerts=false, browserVersion=76.0.3809.87, browserName=chrome, javascriptEnabled=true, platformName=mac os x, setWindowRect=true}]
+Session ID: a0523fca0971025efbd9e6d79f237986
+*** Element info: {Using=css selector, value=.alert-danger}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.WebDriverException: disconnected: unable to send message to renderer
+  (Session info: chrome=76.0.3809.87)
+Build info: version: '3.4.0', revision: 'unknown', time: 'unknown'
+System info: host: 'laptop-rajeshpatil.local', ip: '192.168.0.102', os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '10.14.5', java.version: '1.8.0_131'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{networkConnectionEnabled=false, chrome={chromedriverVersion=76.0.3809.68 (420c9498db8ce8fcd190a954d51297672c1515d5-refs/branch-heads/3809@{#864}), userDataDir=/var/folders/g5/ys6qh1s13sj5nx1hdy5r51k80000gp/T/.com.google.Chrome.h3tanM}, timeouts={implicit=0.0, pageLoad=300000.0, script=30000.0}, pageLoadStrategy=normal, unhandledPromptBehavior=dismiss and notify, strictFileInteractability=false, platform=ANY, proxy=Proxy(), goog:chromeOptions={debuggerAddress=localhost:53481}, acceptInsecureCerts=false, browserVersion=76.0.3809.87, browserName=chrome, javascriptEnabled=true, platformName=mac os x, setWindowRect=true}]
+Session ID: a0523fca0971025efbd9e6d79f237986
+*** Element info: {Using=css selector, value=.alert-danger}
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:150)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:115)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:45)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:164)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:82)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:637)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:410)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByCssSelector(RemoteWebDriver.java:501)
+	at org.openqa.selenium.By$ByCssSelector.findElement(By.java:430)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:402)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at com.sun.proxy.$Proxy39.isDisplayed(Unknown Source)
+	at com.givingforce.automation.pages.BasePage.hasError(BasePage.java:728)
+	at com.givingforce.automation.pages.common.Login.otherSessionFound(Login.java:66)
+	at com.givingforce.automation.pages.common.Login.doLogIn(Login.java:58)
+	at com.givingforce.automation.bi.TestAdminRunVolAppBI.test_volsavesanpshotandview(TestAdminRunVolAppBI.java:113)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:86)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:643)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:820)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1128)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:129)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:112)
+	at org.testng.TestRunner.privateRun(TestRunner.java:782)
+	at org.testng.TestRunner.run(TestRunner.java:632)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:366)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:361)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:319)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:268)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:86)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1244)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1169)
+	at org.testng.TestNG.run(TestNG.java:1064)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray2(ReflectionUtils.java:186)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:161)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:84)
+	at org.apache.maven.plugin.surefire.InPluginVMSurefireStarter.runSuitesInProcess(InPluginVMSurefireStarter.java:87)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeProvider(AbstractSurefireMojo.java:1132)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeAfterPreconditionsChecked(AbstractSurefireMojo.java:991)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.execute(AbstractSurefireMojo.java:837)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo(DefaultBuildPluginManager.java:134)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:208)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:154)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:146)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:117)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:81)
+	at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:51)
+	at org.apache.maven.lifecycle.internal.LifecycleStarter.execute(LifecycleStarter.java:128)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:309)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:194)
+	at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:107)
+	at org.apache.maven.cli.MavenCli.execute(MavenCli.java:993)
+	at org.apache.maven.cli.MavenCli.doMain(MavenCli.java:345)
+	at org.apache.maven.cli.MavenCli.main(MavenCli.java:191)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:289)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:229)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:415)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:356)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.WebDriverException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_volsavesanpshotandview -->
+        <test-method status="PASS" signature="closeDriver()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolAppBI@17533e33]" name="closeDriver" is-config="true" duration-ms="168" started-at="2019-08-06T23:07:58Z" finished-at="2019-08-06T23:07:58Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolAppBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunCharityBI">
+        <test-method status="PASS" signature="updateDbProperties(java.lang.String)[pri:0, instance:com.givingforce.automation.bi.TestAdminRunCharityBI@56110fb0]" name="updateDbProperties" is-config="true" duration-ms="2715" started-at="2019-08-07T10:22:10Z" finished-at="2019-08-07T10:22:12Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Properties_File5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateDbProperties -->
+        <test-method status="PASS" signature="test_Login()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunCharityBI@56110fb0]" name="test_Login" is-config="true" duration-ms="12218" started-at="2019-08-07T10:22:12Z" finished-at="2019-08-07T10:22:25Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_Login -->
+        <test-method status="PASS" signature="test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunCharityBI@56110fb0]" name="test_volsavesanpshotandview" duration-ms="193507" started-at="2019-08-07T10:22:25Z" finished-at="2019-08-07T10:25:38Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_volsavesanpshotandview -->
+        <test-method status="PASS" signature="closeDriver()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunCharityBI@56110fb0]" name="closeDriver" is-config="true" duration-ms="533" started-at="2019-08-07T10:25:38Z" finished-at="2019-08-07T10:25:39Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunCharityBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunPayrollLogBI">
+        <test-method status="PASS" signature="updateDbProperties(java.lang.String)[pri:0, instance:com.givingforce.automation.bi.TestAdminRunPayrollLogBI@13adb109]" name="updateDbProperties" is-config="true" duration-ms="2761" started-at="2019-08-06T23:03:43Z" finished-at="2019-08-06T23:03:45Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Properties_File5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateDbProperties -->
+        <test-method status="PASS" signature="test_Login()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunPayrollLogBI@13adb109]" name="test_Login" is-config="true" duration-ms="13887" started-at="2019-08-06T23:03:45Z" finished-at="2019-08-06T23:03:59Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_Login -->
+        <test-method status="PASS" signature="test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunPayrollLogBI@13adb109]" name="test_volsavesanpshotandview" duration-ms="201934" started-at="2019-08-06T23:03:59Z" finished-at="2019-08-06T23:07:21Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_volsavesanpshotandview -->
+        <test-method status="PASS" signature="closeDriver()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunPayrollLogBI@13adb109]" name="closeDriver" is-config="true" duration-ms="169" started-at="2019-08-06T23:07:21Z" finished-at="2019-08-06T23:07:21Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunPayrollLogBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolOppBI">
+        <test-method status="PASS" signature="updateDbProperties(java.lang.String)[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolOppBI@78744eb2]" name="updateDbProperties" is-config="true" duration-ms="3254" started-at="2019-08-06T22:59:30Z" finished-at="2019-08-06T22:59:33Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Properties_File5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateDbProperties -->
+        <test-method status="PASS" signature="test_Login()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolOppBI@78744eb2]" name="test_Login" is-config="true" duration-ms="18045" started-at="2019-08-06T22:59:33Z" finished-at="2019-08-06T22:59:51Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_Login -->
+        <test-method status="PASS" signature="test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolOppBI@78744eb2]" name="test_volsavesanpshotandview" duration-ms="231414" started-at="2019-08-06T22:59:51Z" finished-at="2019-08-06T23:03:42Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_volsavesanpshotandview -->
+        <test-method status="PASS" signature="closeDriver()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolOppBI@78744eb2]" name="closeDriver" is-config="true" duration-ms="242" started-at="2019-08-06T23:03:42Z" finished-at="2019-08-06T23:03:43Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolOppBI -->
+      <class name="com.givingforce.automation.bi.TestAdminRunVolFeedabackBI">
+        <test-method status="PASS" signature="updateDbProperties(java.lang.String)[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="updateDbProperties" is-config="true" duration-ms="3954" started-at="2019-08-07T07:32:38Z" finished-at="2019-08-07T07:32:42Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Properties_File5]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateDbProperties -->
+        <test-method status="PASS" signature="test_Login()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_Login" is-config="true" duration-ms="6812059" started-at="2019-08-07T07:32:42Z" finished-at="2019-08-07T09:26:14Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_Login -->
+        <test-method status="PASS" signature="test_volsavesanpshotandview()[pri:1, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volsavesanpshotandview" duration-ms="2762873" started-at="2019-08-07T09:26:14Z" finished-at="2019-08-07T10:12:17Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_volsavesanpshotandview -->
+        <test-method status="PASS" signature="closeDriver()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="closeDriver" is-config="true" duration-ms="282" started-at="2019-08-07T10:12:17Z" finished-at="2019-08-07T10:12:17Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+        <test-method status="PASS" signature="test_Login()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_Login" is-config="true" duration-ms="21253" started-at="2019-08-07T10:12:17Z" finished-at="2019-08-07T10:12:38Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_Login -->
+        <test-method status="FAIL" signature="test_volFeedBackBIDataValidation()[pri:3, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="test_volFeedBackBIDataValidation" duration-ms="71012" started-at="2019-08-07T10:12:38Z" finished-at="2019-08-07T10:13:49Z">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+	Not able to select option]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+	Not able to select option
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:43)
+	at com.givingforce.automation.pages.bi.BIHome.verifySelectOption(BIHome.java:1401)
+	at com.givingforce.automation.bi.TestAdminRunVolFeedabackBI.test_volFeedBackBIDataValidation(TestAdminRunVolFeedabackBI.java:177)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:86)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:643)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:820)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1128)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:129)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:112)
+	at org.testng.TestRunner.privateRun(TestRunner.java:782)
+	at org.testng.TestRunner.run(TestRunner.java:632)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:366)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:361)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:319)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:268)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:86)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1244)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1169)
+	at org.testng.TestNG.run(TestNG.java:1064)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.util.ReflectionUtils.invokeMethodWithArray2(ReflectionUtils.java:186)
+	at org.apache.maven.surefire.booter.ProviderFactory$ProviderProxy.invoke(ProviderFactory.java:161)
+	at org.apache.maven.surefire.booter.ProviderFactory.invokeProvider(ProviderFactory.java:84)
+	at org.apache.maven.plugin.surefire.InPluginVMSurefireStarter.runSuitesInProcess(InPluginVMSurefireStarter.java:87)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeProvider(AbstractSurefireMojo.java:1132)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.executeAfterPreconditionsChecked(AbstractSurefireMojo.java:991)
+	at org.apache.maven.plugin.surefire.AbstractSurefireMojo.execute(AbstractSurefireMojo.java:837)
+	at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo(DefaultBuildPluginManager.java:134)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:208)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:154)
+	at org.apache.maven.lifecycle.internal.MojoExecutor.execute(MojoExecutor.java:146)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:117)
+	at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject(LifecycleModuleBuilder.java:81)
+	at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build(SingleThreadedBuilder.java:51)
+	at org.apache.maven.lifecycle.internal.LifecycleStarter.execute(LifecycleStarter.java:128)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:309)
+	at org.apache.maven.DefaultMaven.doExecute(DefaultMaven.java:194)
+	at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:107)
+	at org.apache.maven.cli.MavenCli.execute(MavenCli.java:993)
+	at org.apache.maven.cli.MavenCli.doMain(MavenCli.java:345)
+	at org.apache.maven.cli.MavenCli.main(MavenCli.java:191)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced(Launcher.java:289)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.launch(Launcher.java:229)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode(Launcher.java:415)
+	at org.codehaus.plexus.classworlds.launcher.Launcher.main(Launcher.java:356)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_volFeedBackBIDataValidation -->
+        <test-method status="PASS" signature="closeDriver()[pri:0, instance:com.givingforce.automation.bi.TestAdminRunVolFeedabackBI@66947db6]" name="closeDriver" is-config="true" duration-ms="137" started-at="2019-08-07T10:13:49Z" finished-at="2019-08-07T10:13:50Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- com.givingforce.automation.bi.TestAdminRunVolFeedabackBI -->
+    </test> <!-- ELC Test -->
+  </suite> <!-- BI -->
+</testng-results>

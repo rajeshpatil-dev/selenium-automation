@@ -1,0 +1,33 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Automation test cases of MF Module Run For Barclays " verbose="1">
+	 <test name="Barclays test" preserve-order="true">
+	 <parameter name="property_file" value="Properties_File2"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="Barclays" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			 <class name="com.givingforce.automation.mf.TestUserMfApp" /> 
+			<class name="com.givingforce.automation.mf.TestAdminMfApp" /> 
+			 <class name="com.givingforce.automation.mf.AdminSideTestCase" /> 
+	</classes>
+	</test>
+	 <test name="YBS test" preserve-order="true">
+	 <parameter name="property_file" value="Properties_File6"></parameter>
+		<groups>
+			<run>
+				<include name="login" />
+				<include name="YBS" /> 
+				<include name="logout" />
+			</run>
+		</groups>
+		<classes>
+			 <class name="com.givingforce.automation.mf.TestUserMfApp" /> 
+			<class name="com.givingforce.automation.mf.TestAdminMfApp" /> 
+			 <class name="com.givingforce.automation.mf.AdminSideTestCase" /> 
+	</classes>
+	</test>
+</suite> 

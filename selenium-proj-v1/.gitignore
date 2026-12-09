@@ -1,0 +1,7 @@
+selenium-proj-v1/src/main/resources/configs/
+selenium-proj-v1/src/main/resources/configs/Properties_File7.properties 
+.env
+.env.*
+*.secret
+secrets.properties
+credentials.json
